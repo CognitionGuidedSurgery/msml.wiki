@@ -19,7 +19,7 @@ or
 
 or you can install the python libs into an virtual environment. Probably the installation of lxml fails, because of missing libxml-dev headers. You can install it the headers or the precompiled version from your distribution: 
 
-   $ sudo apt-get install python-lxml
+    $ sudo apt-get install python-lxml
 
 ## Operators Requirements
 

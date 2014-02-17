@@ -44,6 +44,9 @@ You do not need to install all C++ libs. It just depends on the operators you wa
         $ apt-get install meshlab vcglib # UBUNTU/DEBIAN -> library ist header-only
 
 4. CGAL (apt-get install CGAL ?), bisher nur unter Windows getestet
+
+    $ sudo apt-get install libcgal-dev
+ 
    - CGAL_USE_VTK in CMake setzen. Image_3.cpp, zeile 202 patchen: 
      int vtk_type = vtk_image->GetPointData()->GetScalars()->GetDataType();
 Die linux Bibliothekennamen sind noch ohne Gewähr -> bitte testen und korrigieren

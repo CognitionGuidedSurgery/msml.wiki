@@ -28,7 +28,7 @@ You do not need to install all C++ libs. It just depends on the operators you wa
 1. VTK  is mandatory and needed from msml 
    You can install the VTK from your distribution 
       
-        $  sudo apt-get install VTK # UBUNTU
+        $  sudo apt-get install libvtk5.8 libvtk5-dev # UBUNTU
         $  sudo yum install VTK # fedora 
 
 2. Tetgen 

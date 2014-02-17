@@ -25,6 +25,10 @@ or you can install the python libs into an virtual environment. Probably the ins
 
 You do not need to install all C++ libs. It just depends on the operators you want to use. 
 
+0. 
+
+    $ sudo apt-get install python-dev
+
 1. VTK  is mandatory and needed from msml 
    You can install the VTK from your distribution 
       

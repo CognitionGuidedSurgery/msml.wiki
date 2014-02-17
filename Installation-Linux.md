@@ -42,6 +42,11 @@ You do not need to install all C++ libs. It just depends on the operators you wa
 4. CGAL (apt-get install CGAL ?), bisher nur unter Windows getestet
    - CGAL_USE_VTK in CMake setzen. Image_3.cpp, zeile 202 patchen: 
      int vtk_type = vtk_image->GetPointData()->GetScalars()->GetDataType();
-
-
 Die linux Bibliothekennamen sind noch ohne Gewähr -> bitte testen und korrigieren
+
+## Compiling the C++ operators
+1. Start cmake-gui
+2. Select the "operator" subdirectory of the msml repository as the source folder, choose build folder
+3. Press configure, choose generator, then generate makefiles
+4. Build with the chosen system (e.g. just type "make" in the build folder when using unix makefiles)
+

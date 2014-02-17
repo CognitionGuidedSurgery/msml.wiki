@@ -45,6 +45,15 @@ You do not need to install all C++ libs. It just depends on the operators you wa
 Die linux Bibliothekennamen sind noch ohne Gewähr -> bitte testen und korrigieren
 
 ## Compiling the C++ operators
+
+with cmake:
+
+    $ cd <msml-project-dir>
+    $ mkdir cbuild && cd cbuild
+    $ cmake ../operators && make -j3 
+
+with cmake-gui:
+
 1. Start cmake-gui
 2. Select the "operator" subdirectory of the msml repository as the source folder, choose build folder
 3. Press configure, choose generator, then generate makefiles

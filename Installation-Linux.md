@@ -33,7 +33,7 @@ You do not need to install all C++ libs. It just depends on the operators you wa
 
 2. Tetgen 
  
-        $ apt-get install tetgen libtet1.4.2-dev libtet1.4.2 #UBUNTU/DEBIAN
+        $ apt-get install tetgen libtet1.4-dev libtet1.4 #UBUNTU/DEBIAN
 
 3. VCG lib 
  

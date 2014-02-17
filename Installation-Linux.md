@@ -27,7 +27,7 @@ You do not need to install all C++ libs. It just depends on the operators you wa
 
 0. 
 
-    $ sudo apt-get install python-dev
+    $ sudo apt-get install python-dev libboost-all-dev
 
 1. VTK  is mandatory and needed from msml 
    You can install the VTK from your distribution 

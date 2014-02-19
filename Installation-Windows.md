@@ -15,9 +15,6 @@ Build for 64bit with Visual Studio 2010
 * Use CMake to configure and generate the MSML visual studio .sln file
  * Select the "operator" subdirectory of the msml repository as the source folder and choose build folder.
  * Fill in all notFound paths
- * Hints:
-  * Use tetgens debug lib in tetgen_library
-  * Use BOOST_ROOT and BOOST_LIBRARY_DIR to reference boost.
 
 ## Configure the Python enviroment
 * Download and install Python (take care for boost compatibility, version 2.7.5 tested) http://www.python.org/ftp/python/2.7.5/python-2.7.5.amd64.msi

@@ -5,7 +5,7 @@ You should start with cloning the repository in your directory of choice (e.g. $
 
 MSML needs C++ libs and Python libs. 
 
-## python libs 
+## Python libs 
 
 You can simple execute following commands.  
 
@@ -23,13 +23,13 @@ or you can install the python libs into an virtual environment. Probably the ins
 
 ## Operators Requirements
 
-You do not need to install all C++ libs. It just depends on the operators you want to use. 
+You only need Python, Boost and VTK to run MSML. However, more operators can be unlocked by installing the appropriate 3rd party libs.
 
-0. 
+0. Install Python and Boost.
 
     $ sudo apt-get install python-dev libboost-all-dev
 
-1. VTK  is mandatory and needed from msml 
+1. Install VTK
    You can install the VTK from your distribution 
       
         $  sudo apt-get install libvtk5.8 libvtk5-dev # UBUNTU
@@ -38,6 +38,7 @@ You do not need to install all C++ libs. It just depends on the operators you wa
 2. Tetgen 
  
         $ apt-get install tetgen libtet1.4-dev libtet1.4 #UBUNTU/DEBIAN
+We recommend installing the newest version 1.5 from http://wias-berlin.de/software/tetgen/#Download
 
 3. VCG lib 
  

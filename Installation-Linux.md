@@ -29,8 +29,7 @@ You only need Python, Boost and VTK to run MSML. However, more operators can be 
 
     $ sudo apt-get install python-dev libboost-all-dev
 
-1. Install VTK
-   You can install the VTK from your distribution 
+1. You can install the VTK from your distribution 
       
         $  sudo apt-get install libvtk5.8 libvtk5-dev # UBUNTU
         $  sudo yum install VTK # fedora 
@@ -44,7 +43,7 @@ We recommend installing the newest version 1.5 from http://wias-berlin.de/softwa
  
         $ apt-get install meshlab vcglib # UBUNTU/DEBIAN -> library ist header-only
 
-4. CGAL (apt-get install CGAL ?), bisher nur unter Windows getestet
+4. CGAL 
 
     $ sudo apt-get install libcgal-dev
 

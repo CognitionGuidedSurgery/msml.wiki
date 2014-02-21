@@ -3,9 +3,9 @@
 MSML use sorts logic as the backbone of type safety. Sorts are mapped to Python classes and types.
 The base package of msml comes with a predefined sorts for the defined operators. If you have any wishes feel free to open an [issue](https://github.com/CognitionGuidedSurgery/msml/issues). 
 
-We use two sorts tree! One tree if the **type** the other is **format**. **type** hierarchy describes the data type (int, str, vertices, mesh) and can be interpreted as Classes or Data Types in C++ or Python. The **format** express the kind storage on the hdd or memory (e.g. the file suffix).
+We use two sorts trees! One tree is the **type** the other one is for **format**. **type** hierarchy describes the data type (int, str, vertices, mesh) and can be interpreted as Classes or Data Types in C++ or Python. The **format** express the kind storage on the hdd or memory (e.g. the file suffix).
 
-If you want to handle if Python types only you do not need to specify any format. A `Sort` is build up from a `type` and a `format` (`Sort(type, format)`), where `format` can be `None`. A given variable _v_ (resp. output slot) is suitable for an input _i_ iff. the sort of _v_ is more or equal specific that the sort of _i_:  sort(_v_) <= sort(_i_)
+If you want to handle if Python types only you do not need to specify the format. A `Sort` is build up from a `type` and a `format` (`Sort(type, format)`), where `format` can be `None`. A given variable _v_ (resp. output slot) is suitable for an input _i_ iff. the sort of _v_ is more or equal specific than the sort of _i_:  sort(_v_) <= sort(_i_)
 
 sort(_a_) <= sort(_b_) iff. 
 ```python
@@ -49,7 +49,6 @@ Legend: *MSML sort name* | `Python type`
     * **png**
     * **jpg**
     * **gif**
-
 
 ## Converters and Checks
 

@@ -1,4 +1,4 @@
-
+Elements are very special. They describe information in the scene graph and are handled by the exporters. Normally any definition of a new element leads to a change in an exporter.
 
 ## Example 
 
@@ -22,6 +22,15 @@
     </parameters>
 </msml:element>
 ```
+
+#### element > description 
+
+> Text node with documentation
+
+### element > parameters
+
+> A list of `<arg>` describing the parameters slot for this element. 
+> `type` and `format` are allowed.
 
 ### element > parameters > arg
 
@@ -56,7 +65,3 @@ Attribute  | Value | Annotation
    <meta key="doc">displacement field</meta>
 </arg>
 ```
-
-#### element > description 
-
-> Text node with documentation

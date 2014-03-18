@@ -52,13 +52,13 @@ Attribute | Value | Annotation
 ----------|-------|--------------
 name | Identifier | Name of the operator, this will be the tag name in the msml workflow.
 
-Allowed subtypes: `runtime`, `input`, `output`, `parameters` 
+Allowed subtypes: `<runtime>`, `<input>`, `<output>`, `<parameters>` 
 
 #### operator > runtime
 
 Attribute: none
 
-Allowed Elements: `python`, `sh`, `so` 
+Allowed Elements: `<python>`, `<sh>`, `<so>` 
 
 #### operator > runtime > python
 
@@ -66,8 +66,8 @@ Allowed Elements: `python`, `sh`, `so`
 
 Attribute | Value | Annotation
 ----------|-------|--------------
-module    | string     | module name (should be a valid python identifier)
-function  | string     | function name (should be a valid python identifier)
+`module`    | string     | module name (should be a valid python identifier)
+`function`  | string     | function name (should be a valid python identifier)
 
 Allowed elements: none
 
@@ -77,7 +77,7 @@ Allowed elements: none
 
 Attribute | Value | Annotation
 ----------|-------|--------------
-template | string     | The command line to be executed. Use ${input_name} as placeholders for the values of the input slots
+`template` | string     | The command line to be executed. Use ${input_name} as placeholders for the values of the input slots
 
 Allowed elements: none
 
@@ -87,8 +87,8 @@ Allowed elements: none
 
 Attribute | Value | Annotation
 ----------|-------|--------------
-file   | string     | file name to shared object or dll file
-symbol | string     | symbol name within the given file
+`file`   | string     | file name to shared object or dll file
+`symbol` | string     | symbol name within the given file
 
 Allowed elements: none
 
@@ -102,11 +102,11 @@ Allowed elements: none
 
 Attribute | Value | Annotation
 ----------|-------|--------------
-name     | Identifier | the slot name 
-type     | string     | slot type 
-format   | string     | slot format
-optional | bool (0/1) | argument is optional (=> no error when not set by user)
-default  | string     | default value (only suitable for parameters)
+`name`     | Identifier | the slot name 
+`type`     | string     | slot type 
+`format`   | string     | slot format
+`optional` | bool (0/1) | argument is optional (=> no error when not set by user)
+`default`  | string     | default value (only suitable for parameters)
 
 Allowed elements: `<meta>` 
 
@@ -115,10 +115,10 @@ Allowed elements: `<meta>`
 > Meta data for a slot (e.g. documentation)
 > The `value` attribute can be omitted when the content is written as a text node.
 
-Attribute | Value | Annotation
-----------|-------|--------------
-key      | Identifier | entry key
-value    | string     |
+Attribute  | Value | Annotation
+-----------|-------|--------------
+`key`      | Identifier | entry key
+`value`    | string     |
 
 ```xml
 <arg name="dvf" type="file.vtk">
@@ -155,6 +155,6 @@ Allowed elements: `<entry>`
 > The `value` attribute can be omitted when the content is written as a text node.
 
 Attribute | Value | Annotation
--------------------------------
-key      | Identifier | entry key
-value    | string     |
+----------|-------|--------------
+`key`      | Identifier | entry key
+`value`    | string     |

@@ -49,7 +49,7 @@ An Operator consists of:
 #### operator
 
 Attribute | Value | Annotation
--------------------------------
+----------|-------|--------------
 name | Identifier | Name of the operator, this will be the tag name in the msml workflow.
 
 Allowed subtypes: `runtime`, `input`, `output`, `parameters` 
@@ -65,9 +65,9 @@ Allowed Elements: `python`, `sh`, `so`
 > Defines information for a python operator (a function in python)
 
 Attribute | Value | Annotation
--------------------------------
-module   | string     | module name (should be a valid python identifier)
-function | string     | function name (should be a valid python identifier)
+----------|-------|--------------
+module    | string     | module name (should be a valid python identifier)
+function  | string     | function name (should be a valid python identifier)
 
 Allowed elements: none
 
@@ -76,7 +76,7 @@ Allowed elements: none
 > Defines runtime information for a shell operator (shell scripts or executables, ...)
 
 Attribute | Value | Annotation
--------------------------------
+----------|-------|--------------
 template | string     | The command line to be executed. Use ${input_name} as placeholders for the values of the input slots
 
 Allowed elements: none
@@ -86,7 +86,7 @@ Allowed elements: none
 > defines an operator based on a symbol in a shared object
 
 Attribute | Value | Annotation
--------------------------------
+----------|-------|--------------
 file   | string     | file name to shared object or dll file
 symbol | string     | symbol name within the given file
 
@@ -101,7 +101,7 @@ Allowed elements: none
 > Describes a slot
 
 Attribute | Value | Annotation
--------------------------------
+----------|-------|--------------
 name     | Identifier | the slot name 
 type     | string     | slot type 
 format   | string     | slot format
@@ -116,7 +116,7 @@ Allowed elements: `<meta>`
 > The `value` attribute can be omitted when the content is written as a text node.
 
 Attribute | Value | Annotation
--------------------------------
+----------|-------|--------------
 key      | Identifier | entry key
 value    | string     |
 

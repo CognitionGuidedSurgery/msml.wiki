@@ -1,0 +1,753 @@
+Version: 2014-03-19 21:00
+
+Operatoren
+---------------------------------------
+
+
+
+paraview ``ShellOperator``
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+- calls paraview with the given ``mesh``
+- user have to click apply to display within paraview
+- blocks the execution
+
+
+*Inputs:*
+
+==== ======== ====== =================== ======== ======= ==== 
+name type     format sort                required default doc  
+---- -------- ------ ------------------- -------- ------- ---- 
+data file.vtk mesh   `meshfile.vtk/None` True     None    None 
+==== ======== ====== =================== ======== ======= ==== 
+
+
+*Output:*
+
+==== ==== ====== ==== ======== ======= === 
+name type format sort required default doc 
+---- ---- ------ ---- -------- ------- --- 
+==== ==== ====== ==== ======== ======= === 
+
+
+*Parameters:*
+
+==== ==== ====== ==== ======== ======= === 
+name type format sort required default doc 
+---- ---- ------ ---- -------- ------- --- 
+==== ==== ====== ==== ======== ======= === 
+
+
+
+*Annotations:*
+
+
+doc
+    - calls paraview with the given ``mesh``
+    - user have to click apply to display within paraview
+    - blocks the execution
+
+
+
+
+
+mesherTetgen ``PythonOperator``
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+
+*Inputs:*
+
+=========== ======== ============== ============================= ======== ======= ==== 
+name        type     format         sort                          required default doc  
+----------- -------- -------------- ----------------------------- -------- ------- ---- 
+surfaceMesh file.vtk triangularMesh `triangularMeshfile.vtk/None` True     None    None 
+=========== ======== ============== ============================= ======== ======= ==== 
+
+
+*Output:*
+
+==== ======== ============= ============================ ======== ======= ==== 
+name type     format        sort                         required default doc  
+---- -------- ------------- ---------------------------- -------- ------- ---- 
+mesh file.vtk linearTetMesh `linearTetMeshfile.vtk/None` True     None    None 
+==== ======== ============= ============================ ======== ======= ==== 
+
+
+*Parameters:*
+
+================ ==== ======== =============== ======== ======= ======================================= 
+name             type format   sort            required default doc                                     
+---------------- ---- -------- --------------- -------- ------- --------------------------------------- 
+preserveBoundary None bool     `bool/None`     True     None    None                                    
+meshFilename     None filename `filename/None` True     None    Optional input filename for the output. 
+================ ==== ======== =============== ======== ======= ======================================= 
+
+
+
+*Annotations:*
+
+
+
+
+
+
+ExtractAllSurfacesByMaterial ``PythonOperator``
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+
+*Inputs:*
+
+====== ======== ============================ =========================================== ======== ======= ==== 
+name   type     format                       sort                                        required default doc  
+------ -------- ---------------------------- ------------------------------------------- -------- ------- ---- 
+meshIn file.vtk linearTetMesh+triangularMesh `linearTetMesh+triangularMeshfile.vtk/None` True     None    None 
+====== ======== ============================ =========================================== ======== ======= ==== 
+
+
+*Output:*
+
+======= ======== ============================ =========================================== ======== ======= ==== 
+name    type     format                       sort                                        required default doc  
+------- -------- ---------------------------- ------------------------------------------- -------- ------- ---- 
+meshOut file.vtk linearTetMesh+triangularMesh `linearTetMesh+triangularMeshfile.vtk/None` True     None    None 
+======= ======== ============================ =========================================== ======== ======= ==== 
+
+
+*Parameters:*
+
+=============== ==== ======== =============== ======== ======= ======================================= 
+name            type format   sort            required default doc                                     
+--------------- ---- -------- --------------- -------- ------- --------------------------------------- 
+meshOutFilename None filename `filename/None` True     None    Optional input filename for the output. 
+cut             None bool     `bool/None`     True     None    None                                    
+=============== ==== ======== =============== ======== ======= ======================================= 
+
+
+
+*Annotations:*
+
+
+
+
+
+
+generateDVF ``PythonOperator``
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+
+*Inputs:*
+
+======= ================= ======================================= =============================================================== ======== ======= ==== 
+name    type              format                                  sort                                                            required default doc  
+------- ----------------- --------------------------------------- --------------------------------------------------------------- -------- ------- ---- 
+RefMesh file.vtk+file.vtu linearTetMesh+displacementOutputRequest `linearTetMesh+displacementOutputRequestfile.vtk+file.vtu/None` True     None    None 
+======= ================= ======================================= =============================================================== ======== ======= ==== 
+
+
+*Output:*
+
+==== ======== ====== ==================== ======== ======= ==== 
+name type     format sort                 required default doc  
+---- -------- ------ -------------------- -------- ------- ---- 
+DVF  file.vtk image  `imagefile.vtk/None` True     None    None 
+==== ======== ====== ==================== ======== ======= ==== 
+
+
+*Parameters:*
+
+====================== ==== ======== =============== ======== ======= ==== 
+name                   type format   sort            required default doc  
+---------------------- ---- -------- --------------- -------- ------- ---- 
+DeformedMesh           None file.vtu `file.vtu/None` True     None    None 
+multipleReferenceGrids None bool     `bool/None`     True     None    None 
+====================== ==== ======== =============== ======== ======= ==== 
+
+
+
+*Annotations:*
+
+
+
+
+
+
+apply-dvf ``PythonOperator``
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+
+*Inputs:*
+
+======== ======== ====== ==================== ======== ======= ==== 
+name     type     format sort                 required default doc  
+-------- -------- ------ -------------------- -------- ------- ---- 
+ApplyDVF file.vtk image  `imagefile.vtk/None` True     None    None 
+======== ======== ====== ==================== ======== ======= ==== 
+
+
+*Output:*
+
+============== ======== ====== ==================== ======== ======= ==== 
+name           type     format sort                 required default doc  
+-------------- -------- ------ -------------------- -------- ------- ---- 
+outputDefImage file.vti image  `imagefile.vti/None` True     None    None 
+============== ======== ====== ==================== ======== ======= ==== 
+
+
+*Parameters:*
+
+================ ==== ======== =============== ======== ======= ==== 
+name             type format   sort            required default doc  
+---------------- ---- -------- --------------- -------- ------- ---- 
+dvf              None file.vtk `file.vtk/None` True     None    None 
+multipleDVF      None bool     `bool/None`     True     None    None 
+reverseDirection None bool     `bool/None`     True     None    None 
+================ ==== ======== =============== ======== ======= ==== 
+
+
+
+*Annotations:*
+
+
+
+
+
+
+voxelize ``PythonOperator``
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+
+*Inputs:*
+
+=========== ======== ============== ============================= ======== ======= ==== 
+name        type     format         sort                          required default doc  
+----------- -------- -------------- ----------------------------- -------- ------- ---- 
+surfaceMesh file.vtk triangularMesh `triangularMeshfile.vtk/None` True     None    None 
+=========== ======== ============== ============================= ======== ======= ==== 
+
+
+*Output:*
+
+===== ======== ================= ================================ ======== ======= ==== 
+name  type     format            sort                             required default doc  
+----- -------- ----------------- -------------------------------- -------- ------- ---- 
+image file.vti segmentationImage `segmentationImagefile.vti/None` True     None    None 
+===== ======== ================= ================================ ======== ======= ==== 
+
+
+*Parameters:*
+
+============= ==== ======== =============== ======== ======= ======================================= 
+name          type format   sort            required default doc                                     
+------------- ---- -------- --------------- -------- ------- --------------------------------------- 
+imageFilename None filename `filename/None` True     None    Optional input filename for the output. 
+resolution    None int      `int/None`      True     None    None                                    
+============= ==== ======== =============== ======== ======= ======================================= 
+
+
+
+*Annotations:*
+
+
+
+
+
+
+boxROIToIndexOperator ``PythonOperator``
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+
+*Inputs:*
+
+==== ======== =============================== ============================================== ======== ======= ==== 
+name type     format                          sort                                           required default doc  
+---- -------- ------------------------------- ---------------------------------------------- -------- ------- ---- 
+mesh file.vtk linearTetMesh, quadraticTetMesh `linearTetMesh, quadraticTetMeshfile.vtk/None` True     None    None 
+==== ======== =============================== ============================================== ======== ======= ==== 
+
+
+*Output:*
+
+======= ========== ========== =========================== ======== ======= ==== 
+name    type       format     sort                        required default doc  
+------- ---------- ---------- --------------------------- -------- ------- ---- 
+indices vector.int indexgroup `indexgroupvector.int/None` True     None    None 
+======= ========== ========== =========================== ======== ======= ==== 
+
+
+*Parameters:*
+
+====== ============ ====== =================== ======== ======= ==== 
+name   type         format sort                required default doc  
+------ ------------ ------ ------------------- -------- ------- ---- 
+box    vector.float None   `vector.float/None` True     None    None 
+select string       None   `string/None`       True     None    None 
+====== ============ ====== =================== ======== ======= ==== 
+
+
+
+*Annotations:*
+
+
+
+
+
+
+colormesh ``PythonOperator``
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+
+*Inputs:*
+
+=========== ======== =============================== ============================================== ======== ======= ==== 
+name        type     format                          sort                                           required default doc  
+----------- -------- ------------------------------- ---------------------------------------------- -------- ------- ---- 
+mesh        file.vtk linearTetMesh, quadraticTetMesh `linearTetMesh, quadraticTetMeshfile.vtk/None` True     None    None 
+coloredMesh file.vtk triangularMesh                  `triangularMeshfile.vtk/None`                  True     None    None 
+=========== ======== =============================== ============================================== ======== ======= ==== 
+
+
+*Output:*
+
+=========== ======== ============== ============================= ======== ======= ==== 
+name        type     format         sort                          required default doc  
+----------- -------- -------------- ----------------------------- -------- ------- ---- 
+coloredMesh file.vtk triangularMesh `triangularMeshfile.vtk/None` True     None    None 
+=========== ======== ============== ============================= ======== ======= ==== 
+
+
+*Parameters:*
+
+==== ==== ====== ==== ======== ======= === 
+name type format sort required default doc 
+---- ---- ------ ---- -------- ------- --- 
+==== ==== ====== ==== ======== ======= === 
+
+
+
+*Annotations:*
+
+
+
+
+
+
+materialId-to-index ``PythonOperator``
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+
+*Inputs:*
+
+==== ======== ============= ============================ ======== ======= ==== 
+name type     format        sort                         required default doc  
+---- -------- ------------- ---------------------------- -------- ------- ---- 
+mesh file.vtk linearTetMesh `linearTetMeshfile.vtk/None` True     None    None 
+==== ======== ============= ============================ ======== ======= ==== 
+
+
+*Output:*
+
+======= ========== ========== =========================== ======== ======= ==== 
+name    type       format     sort                        required default doc  
+------- ---------- ---------- --------------------------- -------- ------- ---- 
+indices vector.int indexGroup `indexGroupvector.int/None` True     None    None 
+======= ========== ========== =========================== ======== ======= ==== 
+
+
+*Parameters:*
+
+==== ==== ====== ============= ======== ======= ==== 
+name type format sort          required default doc  
+---- ---- ------ ------------- -------- ------- ---- 
+num  None int    `int/None`    True     None    None 
+type None string `string/None` True     None    None 
+==== ==== ====== ============= ======== ======= ==== 
+
+
+
+*Annotations:*
+
+
+
+
+
+
+surfaceExtract ``PythonOperator``
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+
+*Inputs:*
+
+====== ======== ============================ =========================================== ======== ======= ==== 
+name   type     format                       sort                                        required default doc  
+------ -------- ---------------------------- ------------------------------------------- -------- ------- ---- 
+meshIn file.vtk linearTetMesh+triangularMesh `linearTetMesh+triangularMeshfile.vtk/None` True     None    None 
+====== ======== ============================ =========================================== ======== ======= ==== 
+
+
+*Output:*
+
+======= ======== ============================ =========================================== ======== ======= ==== 
+name    type     format                       sort                                        required default doc  
+------- -------- ---------------------------- ------------------------------------------- -------- ------- ---- 
+meshOut file.vtk linearTetMesh+triangularMesh `linearTetMesh+triangularMeshfile.vtk/None` True     None    None 
+======= ======== ============================ =========================================== ======== ======= ==== 
+
+
+*Parameters:*
+
+==== ==== ====== =========== ======== ======= ==== 
+name type format sort        required default doc  
+---- ---- ------ ----------- -------- ------- ---- 
+cud  None bool   `bool/None` True     None    None 
+==== ==== ====== =========== ======== ======= ==== 
+
+
+
+*Annotations:*
+
+
+
+
+
+
+stl2vtk ``PythonOperator``
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+
+*Inputs:*
+
+======= ======== ============== ============================= ======== ======= ==== 
+name    type     format         sort                          required default doc  
+------- -------- -------------- ----------------------------- -------- ------- ---- 
+STLMesh file.stl triangularMesh `triangularMeshfile.stl/None` True     None    None 
+======= ======== ============== ============================= ======== ======= ==== 
+
+
+*Output:*
+
+======= ======== ============== ============================= ======== ======= ==== 
+name    type     format         sort                          required default doc  
+------- -------- -------------- ----------------------------- -------- ------- ---- 
+VTKMesh file.vtk triangularMesh `triangularMeshfile.vtk/None` True     None    None 
+======= ======== ============== ============================= ======== ======= ==== 
+
+
+*Parameters:*
+
+=========== ==== ======== =============== ======== ======= ======================================= 
+name        type format   sort            required default doc                                     
+----------- ---- -------- --------------- -------- ------- --------------------------------------- 
+vtkFilename None filename `filename/None` True     None    Optional input filename for the output. 
+=========== ==== ======== =============== ======== ======= ======================================= 
+
+
+
+*Annotations:*
+
+
+
+
+
+
+vtk-mesh-to-abaqus-mesh-str ``PythonOperator``
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+
+*Inputs:*
+
+========= ======== ============================== ============================================= ======== ======= ==== 
+name      type     format                         sort                                          required default doc  
+--------- -------- ------------------------------ --------------------------------------------- -------- ------- ---- 
+inputMesh file.vtk linearTetMesh+quadraticTetMesh `linearTetMesh+quadraticTetMeshfile.vtk/None` True     None    None 
+========= ======== ============================== ============================================= ======== ======= ==== 
+
+
+*Output:*
+
+==== ====== ============================== =========================================== ======== ======= ==== 
+name type   format                         sort                                        required default doc  
+---- ------ ------------------------------ ------------------------------------------- -------- ------- ---- 
+mesh string linearTetMesh+quadraticTetMesh `linearTetMesh+quadraticTetMeshstring/None` True     None    None 
+==== ====== ============================== =========================================== ======== ======= ==== 
+
+
+*Parameters:*
+
+============ ==== ====== ============= ======== ======= ==== 
+name         type format sort          required default doc  
+------------ ---- ------ ------------- -------- ------- ---- 
+partName     None string `string/None` True     None    None 
+materialName None string `string/None` True     None    None 
+============ ==== ====== ============= ======== ======= ==== 
+
+
+
+*Annotations:*
+
+
+
+
+
+
+mesherCGALi2v ``PythonOperator``
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+
+*Inputs:*
+
+===== ======== ================= ================================ ======== ======= ==== 
+name  type     format            sort                             required default doc  
+----- -------- ----------------- -------------------------------- -------- ------- ---- 
+image file.vti segmentationImage `segmentationImagefile.vti/None` True     None    None 
+===== ======== ================= ================================ ======== ======= ==== 
+
+
+*Output:*
+
+==== ======== ============= ============================ ======== ======= ==== 
+name type     format        sort                         required default doc  
+---- -------- ------------- ---------------------------- -------- ------- ---- 
+mesh file.vtk linearTetMesh `linearTetMeshfile.vtk/None` True     None    None 
+==== ======== ============= ============================ ======== ======= ==== 
+
+
+*Parameters:*
+
+====================== ==== ======== =============== ======== ======= ======================================= 
+name                   type format   sort            required default doc                                     
+---------------------- ---- -------- --------------- -------- ------- --------------------------------------- 
+meshFilename           None filename `filename/None` True     None    Optional input filename for the output. 
+facet_angle            None float    `float/None`    True     None    None                                    
+facet_size             None float    `float/None`    True     None    None                                    
+facet_distance         None float    `float/None`    True     None    None                                    
+cell_radius_edge_ratio None float    `float/None`    True     None    None                                    
+cell_size              None float    `float/None`    True     None    None                                    
+odt                    None bool     `bool/None`     True     None    None                                    
+lloyd                  None bool     `bool/None`     True     None    None                                    
+pertube                None bool     `bool/None`     True     None    None                                    
+exude                  None bool     `bool/None`     True     None    None                                    
+====================== ==== ======== =============== ======== ======= ======================================= 
+
+
+
+*Annotations:*
+
+
+
+
+
+
+mesherCGALs2v ``PythonOperator``
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+
+*Inputs:*
+
+=========== ======== ============== ============================= ======== ======= ==== 
+name        type     format         sort                          required default doc  
+----------- -------- -------------- ----------------------------- -------- ------- ---- 
+surfaceMesh file.vtk triangularMesh `triangularMeshfile.vtk/None` True     None    None 
+=========== ======== ============== ============================= ======== ======= ==== 
+
+
+*Output:*
+
+==== ======== ============= ============================ ======== ======= ==== 
+name type     format        sort                         required default doc  
+---- -------- ------------- ---------------------------- -------- ------- ---- 
+mesh file.vtk linearTetMesh `linearTetMeshfile.vtk/None` True     None    None 
+==== ======== ============= ============================ ======== ======= ==== 
+
+
+*Parameters:*
+
+====================== ==== ======== =============== ======== ======= ======================================= 
+name                   type format   sort            required default doc                                     
+---------------------- ---- -------- --------------- -------- ------- --------------------------------------- 
+meshFilename           None filename `filename/None` True     None    Optional input filename for the output. 
+preserveFeatures       None bool     `bool/None`     True     None    None                                    
+facet_angle            None float    `float/None`    True     None    None                                    
+facet_size             None float    `float/None`    True     None    None                                    
+facet_distance         None float    `float/None`    True     None    None                                    
+cell_radius_edge_ratio None float    `float/None`    True     None    None                                    
+cell_size              None float    `float/None`    True     None    None                                    
+odt                    None bool     `bool/None`     True     None    None                                    
+lloyd                  None bool     `bool/None`     True     None    None                                    
+pertube                None bool     `bool/None`     True     None    None                                    
+exude                  None bool     `bool/None`     True     None    None                                    
+====================== ==== ======== =============== ======== ======= ======================================= 
+
+
+
+*Annotations:*
+
+
+
+
+
+
+
+Attributes
+---------------------------------------
+
+
+
+displacementContraint ``OAConstraint``
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+    Set fixed points
+
+
+============ ==== ====== ======== ======== ======= ================================================ 
+name         type format sort     required default doc                                              
+------------ ---- ------ -------- -------- ------- ------------------------------------------------ 
+time         None None   `*/None` True     None    Set time.                                        
+indices      None None   `*/None` True     None    Set indices of fixed points separated by spaces. 
+displacement None None   `*/None` True     None    State the displacement of the point.             
+============ ==== ====== ======== ======== ======= ================================================ 
+
+
+
+
+supportingMesh ``OAConstraint``
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+    Add a secondary mesh to support to main mesh. Usable for vessels or bones.
+
+
+============ ==== ====== ======== ======== ======= ======================================================== 
+name         type format sort     required default doc                                                      
+------------ ---- ------ -------- -------- ------- -------------------------------------------------------- 
+youngModulus None None   `*/None` True     None    homogenous youngModulus                                  
+poissonRatio None None   `*/None` True     None    homogenous poissonRatio                                  
+filename     None None   `*/None` True     None    filename (TODO: allow @ operator with use data objects). 
+============ ==== ====== ======== ======== ======= ======================================================== 
+
+
+
+
+fixedConstraint ``OAConstraint``
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+    Set fixed points
+
+
+======= ==== ====== ======== ======== ======= ================================================ 
+name    type format sort     required default doc                                              
+------- ---- ------ -------- -------- ------- ------------------------------------------------ 
+time    None None   `*/None` True     None    Set time.                                        
+indices None None   `*/None` True     None    Set indices of fixed points separated by spaces. 
+======= ==== ====== ======== ======== ======= ================================================ 
+
+
+
+
+springMeshToFixed ``OAConstraint``
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+    Add a spring from point in mesh to fixed point in space.
+
+
+================ ==== ====== ======== ======== ======= ===================================================== 
+name             type format sort     required default doc                                                   
+---------------- ---- ------ -------- -------- ------- ----------------------------------------------------- 
+stiffness        None None   `*/None` True     None    Stiffness between fixed and moving points             
+rayleighStiffnes None None   `*/None` True     None    rayleighStiffnes between fixed and moving points      
+fixedPoints      None None   `*/None` True     None    Coordinates of the fixed points: x1 y1 z1 x2 y2 z2... 
+movingPoints     None None   `*/None` True     None    Coordinates of the fixed points: x1 y1 z1 x2 y2 z2... 
+================ ==== ====== ======== ======== ======= ===================================================== 
+
+
+
+
+surfacePressure ``OAConstraint``
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+    Add pressure load to surface
+
+
+======== ==== ====== ======== ======== ======= ================================================ 
+name     type format sort     required default doc                                              
+-------- ---- ------ -------- -------- ------- ------------------------------------------------ 
+time     None None   `*/None` True     None    Set time                                         
+indices  None None   `*/None` True     None    Set indices of fixed points separated by spaces. 
+pressure None None   `*/None` True     None    State the pressure of the triangle.              
+======== ==== ====== ======== ======== ======= ================================================ 
+
+
+
+
+mass ``ObjectAttribute``
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+    Set properties of the mass
+
+
+=========== ==== ====== ======== ======== ======= ===================== 
+name        type format sort     required default doc                   
+----------- ---- ------ -------- -------- ------- --------------------- 
+name        None None   `*/None` True     None    Name the mass element 
+massDensity None None   `*/None` True     None    Set the mass density  
+=========== ==== ====== ======== ======== ======= ===================== 
+
+
+
+
+linearElasticMaterial ``OAMaterial``
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+    Choose a linear elastic model
+
+
+============ ==== ====== ======== ======== ======= ================================== 
+name         type format sort     required default doc                                
+------------ ---- ------ -------- -------- ------- ---------------------------------- 
+poissonRatio None None   `*/None` True     None    Set the poisson ratio of the model 
+youngModulus None None   `*/None` True     None    Set the young modulus of the model 
+============ ==== ====== ======== ======== ======= ================================== 
+
+
+
+
+illumination ``ObjectAttribute``
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+    Set the illumination model
+
+
+===== ==== ====== ======== ======== ======= ============= 
+name  type format sort     required default doc           
+----- ---- ------ -------- -------- ------- ------------- 
+color None None   `*/None` True     None    Set the color 
+===== ==== ====== ======== ======== ======= ============= 
+
+
+
+
+

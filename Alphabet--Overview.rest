@@ -1,17 +1,29 @@
-Version: 2014-03-19 21:00
+
+
+Version: 2014-03-19 21:26:13.193065
+
+**Operatoren:**  paraview_  mesherTetgen_  ExtractAllSurfacesByMaterial_  generateDVF_  apply-dvf_  voxelize_  boxROIToIndexOperator_  colormesh_  materialId-to-index_  surfaceExtract_  stl2vtk_  vtk-mesh-to-abaqus-mesh-str_  mesherCGALi2v_  mesherCGALs2v_ 
+
+**Elemente:**  displacementContraint_  supportingMesh_  fixedConstraint_  springMeshToFixed_  surfacePressure_  mass_  linearElasticMaterial_  illumination_ 
+
 
 Operatoren
 ---------------------------------------
 
 
 
-paraview ``ShellOperator``
+paraview
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-- calls paraview with the given ``mesh``
-- user have to click apply to display within paraview
-- blocks the execution
 
+    - calls paraview with the given ``mesh``
+    - user have to click apply to display within paraview
+    - blocks the execution
+
+
+
+:type: **ShellOperator**
+:template: ``paraview --data={data}``
 
 *Inputs:*
 
@@ -26,7 +38,6 @@ data file.vtk mesh   `meshfile.vtk/None` True     None    None
 
 ==== ==== ====== ==== ======== ======= === 
 name type format sort required default doc 
----- ---- ------ ---- -------- ------- --- 
 ==== ==== ====== ==== ======== ======= === 
 
 
@@ -34,7 +45,6 @@ name type format sort required default doc
 
 ==== ==== ====== ==== ======== ======= === 
 name type format sort required default doc 
----- ---- ------ ---- -------- ------- --- 
 ==== ==== ====== ==== ======== ======= === 
 
 
@@ -51,11 +61,15 @@ doc
 
 
 
-mesherTetgen ``PythonOperator``
+mesherTetgen
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
 
+
+:type: PythonOperator
+:modul: ``msml.ext.tetgen``
+:function: ``createVolumeMeshTetgen``
 
 *Inputs:*
 
@@ -93,11 +107,15 @@ meshFilename     None filename `filename/None` True     None    Optional input f
 
 
 
-ExtractAllSurfacesByMaterial ``PythonOperator``
+ExtractAllSurfacesByMaterial
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
 
+
+:type: PythonOperator
+:modul: ``msml.ext.misc``
+:function: ``ExtractAllSurfacesByMaterial``
 
 *Inputs:*
 
@@ -135,11 +153,15 @@ cut             None bool     `bool/None`     True     None    None
 
 
 
-generateDVF ``PythonOperator``
+generateDVF
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
 
+
+:type: PythonOperator
+:modul: ``msml.ext.misc``
+:function: ``GenerateDVF``
 
 *Inputs:*
 
@@ -177,11 +199,15 @@ multipleReferenceGrids None bool     `bool/None`     True     None    None
 
 
 
-apply-dvf ``PythonOperator``
+apply-dvf
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
 
+
+:type: PythonOperator
+:modul: ``msml.ext.misc``
+:function: ``ApplyDVF``
 
 *Inputs:*
 
@@ -220,11 +246,15 @@ reverseDirection None bool     `bool/None`     True     None    None
 
 
 
-voxelize ``PythonOperator``
+voxelize
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
 
+
+:type: PythonOperator
+:modul: ``msml.ext.misc``
+:function: ``voxelizeSurfaceMesh``
 
 *Inputs:*
 
@@ -262,11 +292,15 @@ resolution    None int      `int/None`      True     None    None
 
 
 
-boxROIToIndexOperator ``PythonOperator``
+boxROIToIndexOperator
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
 
+
+:type: PythonOperator
+:modul: ``msml.ext.misc``
+:function: ``computeIndicesFromBoxROI``
 
 *Inputs:*
 
@@ -304,11 +338,15 @@ select string       None   `string/None`       True     None    None
 
 
 
-colormesh ``PythonOperator``
+colormesh
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
 
+
+:type: PythonOperator
+:modul: ``msml.ext.misc``
+:function: ``colorMeshOperator``
 
 *Inputs:*
 
@@ -333,7 +371,6 @@ coloredMesh file.vtk triangularMesh `triangularMeshfile.vtk/None` True     None 
 
 ==== ==== ====== ==== ======== ======= === 
 name type format sort required default doc 
----- ---- ------ ---- -------- ------- --- 
 ==== ==== ====== ==== ======== ======= === 
 
 
@@ -345,11 +382,15 @@ name type format sort required default doc
 
 
 
-materialId-to-index ``PythonOperator``
+materialId-to-index
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
 
+
+:type: PythonOperator
+:modul: ``msml.ext.misc``
+:function: ``computeIndicesFromMaterialId``
 
 *Inputs:*
 
@@ -387,11 +428,15 @@ type None string `string/None` True     None    None
 
 
 
-surfaceExtract ``PythonOperator``
+surfaceExtract
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
 
+
+:type: PythonOperator
+:modul: ``msml.ext.misc``
+:function: ``ExtractAllSurfacesByMaterial``
 
 *Inputs:*
 
@@ -428,11 +473,15 @@ cud  None bool   `bool/None` True     None    None
 
 
 
-stl2vtk ``PythonOperator``
+stl2vtk
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
 
+
+:type: PythonOperator
+:modul: ``msml.ext.misc``
+:function: ``convertSTLToVTK``
 
 *Inputs:*
 
@@ -469,11 +518,15 @@ vtkFilename None filename `filename/None` True     None    Optional input filena
 
 
 
-vtk-mesh-to-abaqus-mesh-str ``PythonOperator``
+vtk-mesh-to-abaqus-mesh-str
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
 
+
+:type: PythonOperator
+:modul: ``msml.ext.misc``
+:function: ``convertVTKMeshToAbaqusMeshString``
 
 *Inputs:*
 
@@ -511,11 +564,15 @@ materialName None string `string/None` True     None    None
 
 
 
-mesherCGALi2v ``PythonOperator``
+mesherCGALi2v
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
 
+
+:type: PythonOperator
+:modul: ``msml.ext.cgal``
+:function: ``CreateVolumeMeshi2v``
 
 *Inputs:*
 
@@ -561,11 +618,15 @@ exude                  None bool     `bool/None`     True     None    None
 
 
 
-mesherCGALs2v ``PythonOperator``
+mesherCGALs2v
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
 
+
+:type: PythonOperator
+:modul: ``msml.ext.cgal``
+:function: ``CreateVolumeMeshs2v``
 
 *Inputs:*
 
@@ -618,6 +679,8 @@ Attributes
 
 
 
+.. _displacementContraint:
+
 displacementContraint ``OAConstraint``
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -634,6 +697,8 @@ displacement None None   `*/None` True     None    State the displacement of the
 
 
 
+
+.. _supportingMesh:
 
 supportingMesh ``OAConstraint``
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -652,6 +717,8 @@ filename     None None   `*/None` True     None    filename (TODO: allow @ opera
 
 
 
+.. _fixedConstraint:
+
 fixedConstraint ``OAConstraint``
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -667,6 +734,8 @@ indices None None   `*/None` True     None    Set indices of fixed points separa
 
 
 
+
+.. _springMeshToFixed:
 
 springMeshToFixed ``OAConstraint``
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -686,6 +755,8 @@ movingPoints     None None   `*/None` True     None    Coordinates of the fixed 
 
 
 
+.. _surfacePressure:
+
 surfacePressure ``OAConstraint``
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -703,6 +774,8 @@ pressure None None   `*/None` True     None    State the pressure of the triangl
 
 
 
+.. _mass:
+
 mass ``ObjectAttribute``
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -719,6 +792,8 @@ massDensity None None   `*/None` True     None    Set the mass density
 
 
 
+.. _linearElasticMaterial:
+
 linearElasticMaterial ``OAMaterial``
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -734,6 +809,8 @@ youngModulus None None   `*/None` True     None    Set the young modulus of the 
 
 
 
+
+.. _illumination:
 
 illumination ``ObjectAttribute``
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~

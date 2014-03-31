@@ -39,7 +39,7 @@ You only need Python, Boost and VTK to run MSML. However, more operators can be 
         $ apt-get install tetgen libtet1.4-dev libtet1.4 #UBUNTU/DEBIAN
 
 We recommend installing the newest version 1.5 from http://wias-berlin.de/software/tetgen/#Download.
-Tetgen is in *non-free* repository.
+Tetgen is in *non-free* repository under debian. Debian *Sid* has tetgen1.5.
 
 3. VCG lib 
  

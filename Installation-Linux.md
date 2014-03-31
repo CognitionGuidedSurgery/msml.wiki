@@ -27,7 +27,7 @@ You only need Python, Boost and VTK to run MSML. However, more operators can be 
 
 0. Install Python and Boost.
 
-    $ sudo apt-get install python-dev libboost-all-dev
+        $ sudo apt-get install python-dev libboost-all-dev
 
 1. You can install the VTK from your distribution 
       
@@ -37,7 +37,9 @@ You only need Python, Boost and VTK to run MSML. However, more operators can be 
 2. Tetgen 
  
         $ apt-get install tetgen libtet1.4-dev libtet1.4 #UBUNTU/DEBIAN
-We recommend installing the newest version 1.5 from http://wias-berlin.de/software/tetgen/#Download
+
+We recommend installing the newest version 1.5 from http://wias-berlin.de/software/tetgen/#Download.
+Tetgen is in *non-free* repository.
 
 3. VCG lib 
  

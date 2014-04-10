@@ -33,7 +33,7 @@ The module `msml.exporter` provides the global register `__REGISTER`.
 
 ### Choice 1: Exporter in MSML Core
 
-Exporter that are deliviered with `MSML core` can be inserted in the `__REGISTER` directly:
+Exporter that are deliviered with *MSML core* can be inserted in the `__REGISTER` directly:
 
 1. Import module/class in `src/msml/exporter/__init__.py`
 2. Add entry to dictionary `__REGISTER` (L51) with name and constructor. 

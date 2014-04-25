@@ -8,6 +8,8 @@ You should start with cloning the repository in your directory of choice
 Build for 64bit with Visual Studio 2010
 * Download and install CMake (tested version 2.8.11.2)
 * Download and install Boost (tested version: http://sourceforge.net/projects/boost/files/boost-binaries/1.55.0-build2/ - compatible with Python 2.7.5)
+ * Make sure you have a enviroment variable BOOST_ROOT pointing to your boost directory.
+ * In BOOST_ROOT: Rename the the folder which contains the compile libraries to lib.
 * Download and build VTK with CMake (version 5.10.1 tested - 6.x does not work yet) http://www.vtk.org/files/release/5.10/vtk-5.10.1.zip
 * Download and build CGAL with CMake (version 4.3 tested)  https://gforge.inria.fr/frs/download.php/32993/CGAL-4.3-Setup.exe
 * Download and build Tetgen with CMake (version 1.5 tested)  http://wias-berlin.de/software/tetgen/1.5/src/tetgen1.5.0.zip

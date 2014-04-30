@@ -69,10 +69,8 @@ msml.sorts.register_transfer( given = Sort(Mesh.Surface:triangular, AsFilename.V
                                  fn = lambda x: int(x),
                                  precedence = 100)
 
-The automatic conversion can only take place between Sorts that have the same data types, but different representations. Only operators can change one data type to another. This mapping is usually not unique. 
-
 ```
-with these definition we are able to build an network of conversions from one type to another. Another point is the check of user input in the XML file, especially if a format given. 
+The automatic conversion can only take place between Sorts that have the same data types, but different representations. Only operators can change one data type to another. This mapping is usually not unique. With these definition we are able to build an network of conversions from one type to another. Another point is the check of user input in the XML file, especially if a format given. 
 The function `register_check` handle this:
 
 ```python

@@ -27,8 +27,8 @@ Questions:
   * Surface
     * Triangular
 * Image
-    * 2D Image
-    * 3D Image
+    * Image2D
+    * Image3D
 * PhysicalQuantities
   * Scalar
     * VonMises Stress

@@ -6,7 +6,9 @@ The base package of msml comes with a predefined sorts for the defined operators
 We use two sorts trees! One tree is the **type** the other one is for **representation**. The **type** hierarchy describes the data type (mesh, index set, image etc.). The **representation** expresses how the data is represented in memory or on hdd.
 
 Questions:
+
 1. Both **type** and **representation** should be represented as a Python class hierarchy
+
 2. How is this hierarchy defined / constructed ? Directly in Python or from XML/RDF?
  
 

@@ -26,38 +26,37 @@ Questions:
     * QuadraticTetrahedral
   * Surface
     * Triangular
+* Image
+  *2D Image
+  *3D Image
+* PhysicalQuantities
+  * Scalar
+    * VonMises Stress
+  * Vector
+    * Displacement
+    * Force
+    * Velocity
+  * Tensor
+    * Stress
 
-### type hierarchy 
-
-* *top*  `object`
-  * **int** `int`
-  * **float** `float`
-  * **str** `str`
-    * **filename** `str`
-      * **meshfile**
-        * **triangular**
-        * **quadratic** 
-        * **linear**
-      * **verticesfile**
-  * **indexgroup** `msml.model.sortdef.IndexGroup`
-  * **unicode** `unicode`
-  * **vertice** `msml.model.sortdef.Vertice`
-  * **vertices** `msml.model.sortdef.Vertices`
-  * **mesh** `msml.model.sortdef.Mesh`
-    * **triangular**
-    * **quadratic** 
-    * **linear**
-
-### format hierarchy 
-
-* **_empty_** `None` 
-  * **vti**
-  * **vtk** 
-  * **vtu**
-  * **image**
-    * **png**
-    * **jpg**
-    * **gif**
+### Data representation hierarchy
+* InMemory
+  * float
+  * int
+  * unsigned int (UI)
+  * UIList
+  * intList
+  * floatList
+  *
+* AsFilename
+  * VTK
+     *.vtk
+     *.vtu
+     *.vti
+  * STL
+  * DICOM
+  * HDF5
+  * PNG
 
 ## Converters and Checks
 

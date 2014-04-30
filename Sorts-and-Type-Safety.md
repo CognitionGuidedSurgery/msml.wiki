@@ -15,17 +15,15 @@ Questions:
 
 ### data type hierarchy 
 * IndexSet
-  * NodeSet
-  * FaceSet
-  * ElementSet
-  * MultiPurposeIndexSet
+ * NodeSet
+ * FaceSet
+ * ElementSet
+ * MultiPurposeIndexSet
 * Mesh
-  * Volume
-    * Tetrahdral
-    * Hexahedral
-    * QuadraticTetrahedral
+ * Volume
+  * Tetrahdral
+  * Hexahedral
   * Surface
-    * Triangular
 
 ### type hierarchy 
 

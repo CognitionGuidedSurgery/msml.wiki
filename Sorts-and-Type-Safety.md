@@ -27,8 +27,8 @@ Questions:
   * Surface
     * Triangular
 * Image
-  *2D Image
-  *3D Image
+    *2D Image
+    *3D Image
 * PhysicalQuantities
   * Scalar
     * VonMises Stress
@@ -50,9 +50,9 @@ Questions:
   *
 * AsFilename
   * VTK
-     *.vtk
-     *.vtu
-     *.vti
+      *.vtk
+      *.vtu
+      *.vti
   * STL
   * DICOM
   * HDF5
@@ -60,23 +60,19 @@ Questions:
 
 ## Converters and Checks
 
-A conversion between two types can be done automatically if there is a transfer function known. 
+A conversion between two representations can be done automatically if there is a knwon transfer function. 
 The `msml.sorts` module provides the nessecary interface: 
 
 ```python
-msml.sorts.register_transfer( given = str, 
-                                 to = int,
+msml.sorts.register_transfer( given = Sort(Mesh.Surface:triangular, AsFilename.VTK.vtk), 
+                                 to = (Mesh.Surface:triangular, AsFilename.STL),
                                  fn = lambda x: int(x),
                                  precedence = 100)
 
-msml.sorts.register_transfer( given = Sort(filename, vtk), 
-                                 to = Sort(filename, vti),
-                                 fn = mega_magic(),
-                                 precedence = 999)
+The automatic conversion can only take place between Sorts that have the same data types, but different representations. Only operators can change one data type to another. This mapping is usually not unique. 
 
 ```
-with these definition we are able to build an network of conversions from one type to another. 
-For example the conversion from  `str` to  any other type is important for parameters. These are given as a string in XML. Another point is the check of user input in the XML file, especially if a format given. 
+with these definition we are able to build an network of conversions from one type to another. Another point is the check of user input in the XML file, especially if a format given. 
 The function `register_check` handle this:
 
 ```python

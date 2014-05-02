@@ -3,14 +3,15 @@
 MSML use sorts logic as the backbone of type safety. Sorts are mapped to Python classes and types.
 The base package of msml comes with a predefined sorts for the defined operators. If you have any wishes feel free to open an [issue](https://github.com/CognitionGuidedSurgery/msml/issues). 
 
-We use two sorts trees! One tree is the **type** the other one is for **representation**. The **type** hierarchy describes the data type (mesh, index set, image etc.). The **representation** expresses how the data is represented in memory or on hdd.
+We use two sorts trees! One tree is the **logical type** the other one is for **physical type**. The **logical** hierarchy describes the data type (mesh, index set, image etc.). The **physical** expresses how the data is represented in memory or on hdd.
 
 Questions:
 
-1. Both **type** and **representation** should be represented as a Python class hierarchy
+1. Both **logical** and **physical** should be represented as a Python class hierarchy
 
 2. How is this hierarchy defined / constructed ? Directly in Python or from XML/RDF?
- 
+
+> weigl: First in Python, RDF/XML maybe later 
 
 
 ## The predefined hierarchy
@@ -45,12 +46,12 @@ Questions:
 * InMemory
   * float
   * int
-  * unsigned int (UI)
-  * UIList
-  * intList
-  * floatList
-  *
-* AsFilename
+  * uint
+  * str
+  * ListUI
+  * ListI
+  * ListF
+* AsFilename (``str``)
   * VTK
       *.vtk
       *.vtu

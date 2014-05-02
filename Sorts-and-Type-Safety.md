@@ -16,7 +16,7 @@ Questions:
 
 ## The predefined hierarchy
 
-### data type hierarchy 
+### logical type hierarchy 
 * IndexSet
   * NodeSet
   * FaceSet
@@ -42,7 +42,7 @@ Questions:
   * Tensor
     * Stress
 
-### Data representation hierarchy
+### physical type hierarchy
 * InMemory
   * float
   * int
@@ -52,14 +52,17 @@ Questions:
   * ListI
   * ListF
 * AsFilename (``str``)
-  * VTK
-      *.vtk
-      *.vtu
-      *.vti
-  * STL
-  * DICOM
-  * HDF5
-  * PNG
+  * JPG
+  * PNG 
+  * ContainerFile     
+    * VTK
+        * .vtk
+        * .vtu
+        * .vti
+    * STL
+    * DICOM
+    * HDF5
+
 
 ## Converters and Checks
 

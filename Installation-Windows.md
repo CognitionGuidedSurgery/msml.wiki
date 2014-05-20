@@ -14,6 +14,7 @@ Build for 64bit with Visual Studio 2010
 * Download and build CGAL with CMake (version 4.3 tested)  https://gforge.inria.fr/frs/download.php/32993/CGAL-4.3-Setup.exe
 * Download and build Tetgen with CMake (version 1.5 tested)  http://wias-berlin.de/software/tetgen/1.5/src/tetgen1.5.0.zip
 * Download VCG via SVN (https://svn.code.sf.net/p/vcg/code/trunk/vcglib)
+* Download and install SWIG http://www.swig.org/download.html
 * Use CMake to configure and generate the MSML visual studio .sln file
  * Select the "operator" subdirectory of the msml repository as the source folder and choose build folder.
  * Fill in all notFound paths

@@ -26,6 +26,6 @@ Build for 64bit with Visual Studio 2010
 * Use PIP or easy_install to install required python packages (see requirements.txt)
 
 ##FAQ
-Python Error "Error is DLL load failed: The module was not found.": means the dll was found but dependecy could not be loaded. Try to use the dependecy walker.
+Python Error "Error is DLL load failed: The module was not found.": means the dll was found but a dependency could not be loaded. Try to use the dependecy walker. Have you included all shared dll dirs in path? 
 
 

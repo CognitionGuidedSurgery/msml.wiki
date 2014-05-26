@@ -23,11 +23,11 @@ or you can install the python libs into an virtual environment. Probably the ins
 
 ## Operators Requirements
 
-You only need Python, Boost and VTK to run MSML. However, more operators can be unlocked by installing the appropriate 3rd party libs.
+You only need Swig, Python, Boost and VTK to run MSML. However, more operators can be unlocked by installing the appropriate 3rd party libs.
 
-0. Install Python and Boost.
+0. Install Python, Swig and Boost.
 
-        $ sudo apt-get install python-dev libboost-all-dev
+        $ sudo apt-get install python-dev libboost-all-dev swig
 
 1. You can install the VTK from your distribution 
       

@@ -12,8 +12,8 @@
 # Alphabet
 * Clean up and Naming standards
 
-
 # User Experience 
 * Better error messages
 * Development Environment
+* Creating a nice web page and documentation
 

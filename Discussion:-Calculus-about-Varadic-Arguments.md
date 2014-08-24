@@ -1,3 +1,24 @@
+## What should be doable
+
+* Apply an operator on a list of input and parameters.
+
+* Return of lists as output
+  * access to list single elements `x[5] + 1`
+  * access to ranges of elements  `x[3..5] := 1..3`
+  * setting of specific list elements  `x[5] := a`
+
+* Composition from list for input and output fields:
+  * `x[1..5] <+> x[7..8]`
+
+**All above operations need to handle with static type safety.**
+
+
+
+
+
+***
+
+
 ## Prolog
 
 We have to differ between the varadic arguments (input + parameter) or output.

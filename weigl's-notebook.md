@@ -9,7 +9,7 @@
   * an exporter declares the supported features
   * Features: multiple object, 
 * fixate the report numbers and message (global register)
-
+* translating between points and indices
 
 # MSML 2.0
 

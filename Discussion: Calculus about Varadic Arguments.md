@@ -29,6 +29,30 @@ Support of varadic slots (list values) needs changes during the whole system. Be
 > **Definition: 1 *Varadic Slots** 
 >  A slot *s* with  a virtually type *T* is varadic iff. it accepts list of *T*  (`list[T]`).
 
+## Use cases
+
+### Simple use case: Apply operator to list of files
+
+```xml
+<scene>
+<variables>
+        <var name="colored_surf_meshes" value="ColoredSurfaceMesh.vtk" logical="Mesh" physical="str"/>
+        <var name="input_volume_meshes" value="VolumeMesh.vtk" logical="Mesh" physical="file.vtk"/>
+</variables>
+
+<workflow>
+     <colorMeshOperator name="colorMesh" coloredMesh=VTKMesh="${colored_surf_mehes}" mesh=${input_volume_meshes} />
+
+</workflow>
+              
+</scene>
+
+```
+
+### TODO: Use case with simulation output
+
+
+
 ## Alphabet changes:
 
 An operator slot ``<arg>`` get a varadic flag:

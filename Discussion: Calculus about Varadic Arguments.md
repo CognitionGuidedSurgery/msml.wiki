@@ -36,8 +36,8 @@ Support of varadic slots (list values) needs changes during the whole system. Be
 ```xml
 <scene>
 <variables>
-        <var name="colored_surf_meshes" value="ColoredSurfaceMesh_[1_10].vtk" logical="Mesh" physical="str"/>
-        <var name="input_volume_meshes" value="VolumeMesh_[1_10].vtk" logical="Mesh" physical="file.vtk"/>
+        <listvar name="colored_surf_meshes" value="ColoredSurfaceMesh_*.vtk" logical="Mesh" physical="str"/>
+        <listvar name="input_volume_meshes" value="VolumeMesh_*.vtk" logical="Mesh" physical="file.vtk"/>
 </variables>
 
 <workflow>

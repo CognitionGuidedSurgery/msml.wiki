@@ -21,7 +21,7 @@
 * Varadic arguments -> Better Python API instead of more XML-based functionality
 * Automatic conversion operators -> Python-based VTK converters, import converters from alphabet, different conversions for different logical data types?
 * Python API: To be defined
-* Manage debug output
+* Manage debug output, messaging, error reporting
 
 # Software infrastucture
 * Full VTK 6.1 & Ubuntu 14.04 compatibility

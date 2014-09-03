@@ -50,6 +50,15 @@ Support of varadic slots (list values) needs changes during the whole system. Be
 
 Example with precompiler:
 
+```xml
+<workflow>
+     <!--% for i, x in enumerate(glob("VolumeMesh_*.vtk")) -->
+     <colorMeshOperator name="colorMesh_{{i}}" 
+                        coloredMesh="cm_{{i}}.vtk" mesh="{{x}}" />
+     <!--% endfor --> 
+</workflow>
+```
+
 
 ### TODO: Use case with simulation output
 

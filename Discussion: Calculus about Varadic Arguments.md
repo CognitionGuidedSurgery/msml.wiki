@@ -48,6 +48,9 @@ Support of varadic slots (list values) needs changes during the whole system. Be
 
 ```
 
+Example with precompiler:
+
+
 ### TODO: Use case with simulation output
 
 

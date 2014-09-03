@@ -41,8 +41,7 @@ Support of varadic slots (list values) needs changes during the whole system. Be
 </variables>
 
 <workflow>
-     <colorMeshOperator name="colorMesh" coloredMesh=VTKMesh="${colored_surf_mehes}" mesh=${input_volume_meshes} />
-
+     <colorMeshOperator name="colorMesh" coloredMesh="${colored_surf_meshes}" mesh=${input_volume_meshes} />
 </workflow>
               
 </scene>

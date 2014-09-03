@@ -28,6 +28,9 @@
 * Server für web services
 * Documentation -> define what has do be documented
 
+# Issues
+* MSML file validation, e.g. Ambiguous constraints -> handling? 
+
 # MSML 2.0
 * Exporters should be considered normal operators
 * Exporters can be triggered more than once

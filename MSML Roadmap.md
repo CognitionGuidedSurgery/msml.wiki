@@ -19,9 +19,11 @@
 
 # Extended functionality
 * Varadic arguments -> Better Python API instead of more XML-based functionality
+  Shift to MSML 2.0?
 * Automatic conversion operators -> Python-based VTK converters, import converters from alphabet, different conversions for different logical data types?
-* Python API: To be defined
-* Manage debug output, messaging, error reporting
+* Python API
+* Optimize/Sweep API
+* Manage debug output on Python side, messaging, error reporting, C++ outputs remain, concept for C++ error reporting
 
 # Software infrastucture
 * Full VTK 6.1 & Ubuntu 14.04 compatibility

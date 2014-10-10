@@ -3,17 +3,23 @@ A leight weigth version of Varadic Arguments was implemented.
 
 
 * It allows using an asterik in two parameters of an operator (input file and output filename).
-``` <generateDVF id="dvf" RefMesh="disp*.vtk" DeformedMesh="${VolumeMesher}" DVFFilename="dvf*.vtk" spacing="10"/>```
+``` 
+<generateDVF id="dvf" RefMesh="disp*.vtk" DeformedMesh="${VolumeMesher}" DVFFilename="dvf*.vtk" spacing="10"/>
+```
 * Works for all operators without any alphabet changes
 * Works with conversion (conversions are also operators)
 * Finds all files matching the pattern given in input file
-* Executes the operator for each file - the output filename is generated based on input pattern and concrete file name of the input. ```E.g. input="disp*.vtu" and output="dvf*.vti", existing files: disp01.vtu...disp50.vtu ```
+* Executes the operator for each file - the output filename is generated based on input pattern and concrete file name of the input. 
+```
+E.g. input="disp*.vtu" and output="dvf*.vti", existing files: disp01.vtu...disp50.vtu 
  => outputfiles wil be named dfv01.vti...dvf50.vti)
+```
 * Operator runs are executed in parallel
 * The SOFA exporter can create an output sequence usable for operator chains using 
-```<displacement id="disp" timestep="1" useAsterisk="true"/> ```
-``` <generateDVF id="dvf" RefMesh="${disp}" DeformedMesh="${VolumeMesher}" DVFFilename="dvf*.vtk" spacing="10"/>```
-
+```
+<displacement id="disp" timestep="1" useAsterisk="true"/> 
+<generateDVF id="dvf" RefMesh="${disp}" DeformedMesh="${VolumeMesher}" DVFFilename="dvf*.vtk" spacing="10/>
+```
 
 ## What should be doable
 

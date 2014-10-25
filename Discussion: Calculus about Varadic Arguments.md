@@ -1,5 +1,5 @@
 ## Current state
-A leight weigth version of Varadic Arguments was implemented.
+A lightweight version of Varadic Arguments was implemented.
 
 
 * It allows using an asterik in two parameters of an operator (input file and output filename).

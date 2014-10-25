@@ -1,5 +1,5 @@
 ## Current state
-A lightweight version of Varadic Arguments was implemented.
+A lightweight version of Variadic Arguments was implemented.
 
 
 * It allows using an asterik in two parameters of an operator (input file and output filename).
@@ -44,13 +44,13 @@ E.g. input="disp*.vtu" and output="dvf*.vti", existing files: disp01.vtu...disp5
 
 ## Prolog
 
-We have to differ between the varadic arguments (input + parameter) or output.
-Support of varadic slots (list values) needs changes during the whole system. Beginning from the XML-Schema, considerations of data types, conversion operators and the support in the operators (cpp, shell, ...).
+We have to differ between the variadic arguments (input + parameter) or output.
+Support of variadic slots (list values) needs changes during the whole system. Beginning from the XML-Schema, considerations of data types, conversion operators and the support in the operators (cpp, shell, ...).
 
 *REMARK: Stefan and I discuss a similar topic with the introduction of conversion, in special the explicit conversion.*
 
-> **Definition: 1 *Varadic Slots** 
->  A slot *s* with  a virtually type *T* is varadic iff. it accepts list of *T*  (`list[T]`).
+> **Definition: 1 *Variadic Slots** 
+>  A slot *s* with  a virtually type *T* is variadic iff. it accepts list of *T*  (`list[T]`).
 
 ## Use cases
 
@@ -89,12 +89,12 @@ Example with precompiler:
 
 ## Alphabet changes:
 
-An operator slot ``<arg>`` get a varadic flag:
+An operator slot ``<arg>`` get a variadic flag:
 
 ```xml
 <operator name="var_case">
    <input>
-     <arg name="mesh" physcial="P" logical="T" varadic="true" />
+     <arg name="mesh" physcial="P" logical="T" variadic="true" />
    </input>
     ....
 ```
@@ -131,7 +131,7 @@ Like input we need to defined the acceptance of multiple values
 ```xml
 ...
    <ouput>
-     <arg name="out"  physical="P" logical="T" varadic="true" />
+     <arg name="out"  physical="P" logical="T" variadic="true" />
    </ouput>
   </operator>
 ```
@@ -173,5 +173,5 @@ Has to extended for `list[T] -> list[S]` if. `T->S` is known.
 
 ###  Issues
 
-* No looping over varadic output. 
-  * Consider the use of a pre processor (=> unrolling loops and varadic templates)
+* No looping over variadic output. 
+  * Consider the use of a pre processor (=> unrolling loops and variadic templates)

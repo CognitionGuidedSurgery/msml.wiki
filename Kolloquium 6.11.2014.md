@@ -1,11 +1,18 @@
 ## Verschiedenes
 
-* Mailingliste  `weigl`
+* Mailingliste 
   * Viele Studenten sind nicht auf der Mailingliste eingetragen.
   * Eingreifende Änderungen sollten vorher abgestimmt werden.
  
-
 ## First Release of MSML
+
+> Alexander verlässt in absehbarer Zeit die Entwicklung.
+
+* Feature-Freeze
+  * Beendigung von Änderung und Aufnahme von Features
+  * Aufräumen von Operatoren, Element
+    * Operatoren, Element Konventionen einführen (Name, Typen)
+  * Es existiert ein [Milestone](https://github.com/CognitionGuidedSurgery/msml/milestones/Version%201.0) dafür entsprechende Issues sollten gekennzeichnet werden.
 
 * Dokumentation 
   * Aktuell alles bisschen gefrickel
@@ -19,5 +26,30 @@
     * Python -> Sphinx/Docutils
     * C++ -> Sphinx
 
-  
+* Tutorial als Technical Report aufsetzen?
+
+## Nebenläufige Projekte und Interdependenzen 
+
+* Projekte ruhen
+  * [restflow](http://github.com/CognitionGuidedSurgery/restflow)
+  * [msml-wizard](http://github.com/CognitionGuidedSurgery/msml-wizard)
+  * [msml-gui](http://github.com/CognitionGuidedSurgery/msml-gui)
+* Neu kommt `msml-optimize`
+  * Anforderungen/API
+  * Anforderungen/ABI 
+* UseCases für MSML  
+* Webservices im SFB?
+  * steht Schnittstelle und Benutzerauthentifizierung
+* RDF und Logik
+
+
+
 ## Future and Beyond
+
+* Neue Features oder Ideen
+  * Exporter als regulären Operator
+    * Simulationen können hintereinander/nebeneinander geschaltet werden
+  * Besseres Typsystem:
+    * Liste als *first-citizen* 
+  * XML beibehalten?
+  * 

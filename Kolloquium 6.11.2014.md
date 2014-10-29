@@ -7,7 +7,7 @@
 
 ## First Release of MSML
 
-* [  ] Dokumentation 
+* Dokumentation 
   * Aktuell alles bisschen gefrickel
     * Dokumentation für Operatoren, Elementen werden aus XML extrahiert.
     * C++ Dokumentation wird aus den Header-Dateien extrahiert. 

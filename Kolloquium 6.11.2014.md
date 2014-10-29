@@ -27,6 +27,8 @@
     * C++ -> Sphinx
 
 * Tutorial als Technical Report aufsetzen?
+* Github Wiki aufräumen
+* 
 
 ## Nebenläufige Projekte und Interdependenzen 
 
@@ -41,15 +43,20 @@
 * Webservices im SFB?
   * steht Schnittstelle und Benutzerauthentifizierung
 * RDF und Logik
-
-
+ 
 
 ## Future and Beyond
 
 * Neue Features oder Ideen
-  * Exporter als regulären Operator
+  * Exporter (Simulation) als regulären Operator
     * Simulationen können hintereinander/nebeneinander geschaltet werden
+```
+<simulate exporter="sofa" iterations="20" dt="0.05">
+  <scene> ... </scene>
+  <environment> ... </environment>
+</simulate>
+```
   * Besseres Typsystem:
     * Liste als *first-citizen* 
-  * XML beibehalten?
-  * 
+    * Casting
+  * XML beibehalten/Python-Only?

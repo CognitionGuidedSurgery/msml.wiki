@@ -4,11 +4,11 @@
 
 # Missing
 
-* exporter features
+* **DONE** exporter features 
   * a linter extract needed features from msml file.
   * an exporter declares the supported features
   * Features: multiple object, 
-* fixate the report numbers and message (global register)
+* -fixate the report numbers and message (global register)-
 * translating between points and indices
 
 # MSML 2.0

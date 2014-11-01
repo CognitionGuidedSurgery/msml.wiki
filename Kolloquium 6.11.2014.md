@@ -20,6 +20,7 @@
 * Robustes Konzept für agile Entwicklung
   * Feature-Freezes schwierig/unmöglich
   * Tests zum sichern bestehender Funktionalität
+  * Kozept zum stabilisieren der Kernfunktionalität
   * Branch oder Label Konzept für Releases
 
 * Parallelität
@@ -36,6 +37,7 @@
   * Einführung von Standards
     * Python -> Sphinx/Docutils
     * C++ -> Sphinx
+  * Dokumentation der Kernfunktionalitäten
 
 * Tutorial als Technical Report aufsetzen?
 * Github Wiki aufräumen

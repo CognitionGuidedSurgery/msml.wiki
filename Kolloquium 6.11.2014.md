@@ -12,7 +12,18 @@
   * Beendigung von Änderung und Aufnahme von Features
   * Aufräumen von Operatoren, Element
     * Operatoren, Element Konventionen einführen (Name, Typen)
+    * Behandlung von outfileName Parametern
+  * MSML sollte unter win7 auch im Debug-Mode kompilieren.
+  * AVCD Intergration
   * Es existiert ein [Milestone](https://github.com/CognitionGuidedSurgery/msml/milestones/Version%201.0) dafür entsprechende Issues sollten gekennzeichnet werden.
+
+* Robustes Konzept für agile Entwicklung
+  * Feature-Freezes schwierig/unmöglich
+  * Tests zum sichern bestehender Funktionalität
+  * Branch oder Label Konzept für Releases
+
+* Parallelität
+  * Aktueller Stand & Probleme
 
 * Dokumentation 
   * Aktuell alles bisschen gefrickel
@@ -46,6 +57,10 @@
  
 
 ## Future and Beyond
+
+* Erweiterbarkeit 
+  * Private Funktionalität/Datenypen
+  * CLI
 
 * Neue Features oder Ideen
   * Exporter (Simulation) als regulären Operator

@@ -12,19 +12,21 @@
   * Beendigung von Änderung und Aufnahme von Features
   * Aufräumen von Operatoren, Element
     * Operatoren, Element Konventionen einführen (Name, Typen)
-    * Behandlung von outfileName Parametern
-  * MSML sollte unter win7 auch im Debug-Mode kompilieren.
-  * AVCD Intergration
+    * Behandlung von outfileName Parametern `stoll` 
+  * MSML sollte unter win7 auch im Debug-Mode kompilieren. `stoll` 
+  * AVCD Intergration `stoll` 
   * Es existiert ein [Milestone](https://github.com/CognitionGuidedSurgery/msml/milestones/Version%201.0) dafür entsprechende Issues sollten gekennzeichnet werden.
 
-* Robustes Konzept für agile Entwicklung
-  * Feature-Freezes schwierig/unmöglich
+* Robustes Konzept für agile Entwicklung `stoll`
+  * Feature-Freezes schwierig/unmöglich 
   * Tests zum sichern bestehender Funktionalität
   * Kozept zum stabilisieren der Kernfunktionalität
   * Branch oder Label Konzept für Releases
+  * `weigl`:  MSML muss referenzierbar sein aus Paper ("Beispiel wurde mit Version x.y erzeugt")
+    * *Meinung:* Der Kern muss versioniert werden. Operatoren, Exporter getrennt versionieren?
 
 * Parallelität
-  * Aktueller Stand & Probleme
+  * Aktueller Stand & Probdleme
 
 * Dokumentation 
   * Aktuell alles bisschen gefrickel
@@ -41,7 +43,7 @@
 
 * Tutorial als Technical Report aufsetzen?
 * Github Wiki aufräumen
-* 
+
 
 ## Nebenläufige Projekte und Interdependenzen 
 
@@ -60,7 +62,7 @@
 
 ## Future and Beyond
 
-* Erweiterbarkeit 
+* Erweiterbarkeit `stoll` 
   * Private Funktionalität/Datenypen
   * CLI
 

@@ -26,6 +26,7 @@
     * *Meinung:* Der Kern muss versioniert werden. Operatoren, Exporter getrennt versionieren?
 
 * Parallelität
+  * Anforderungen (Ebene, Datenstrukturen)
   * Aktueller Stand & Probdleme
 
 * Dokumentation 

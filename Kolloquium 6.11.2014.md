@@ -66,7 +66,7 @@
 ## Future and Beyond
 
 * Erweiterbarkeit `stoll` 
-  * Private Funktionalität/Datenypen
+  * Private Funktionalität/Datenypen, local environment
   * CLI
 
 * Neue Features oder Ideen

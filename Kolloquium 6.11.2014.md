@@ -13,6 +13,7 @@
   * Aufräumen von Operatoren, Element
     * Operatoren, Element Konventionen einführen (Name, Typen)
     * Behandlung von outfileName Parametern `stoll` 
+    * Auslagerung der Operatoren in OperatorSet
   * MSML sollte unter win7 auch im Debug-Mode kompilieren. `stoll` 
   * AVCD Intergration `stoll` 
   * Es existiert ein [Milestone](https://github.com/CognitionGuidedSurgery/msml/milestones/Version%201.0) dafür entsprechende Issues sollten gekennzeichnet werden.

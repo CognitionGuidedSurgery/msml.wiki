@@ -8,7 +8,7 @@
 
 > Alexander verlässt in absehbarer Zeit die Entwicklung.
 
-* Feature-Freeze
+* Definition von festem Feature Packet
   * Beendigung von Änderung und Aufnahme von Features
   * Aufräumen von Operatoren
     * Operatoren, Element Konventionen einführen (Name, Typen)

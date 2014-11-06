@@ -11,25 +11,27 @@
 * Definition von festem Feature Packet
   * Beendigung von Änderung und Aufnahme von Features
   * Aufräumen von Operatoren
-    * Operatoren, Element Konventionen einführen (Name, Typen)
+    * Operatoren Konventionen einführen (Name, Typen)
     * Behandlung von outfileName Parametern `stoll` 
     * Auslagerung der Operatoren in OperatorSet
-  * Aufräumen von Elementen
+  * Aufräumen von Elementen / Konventionen? 
   * MSML sollte unter win7 auch im Debug-Mode kompilieren. `stoll` 
-  * AVCD Intergration `stoll` 
+  * AVCD Intergration, genereller Umgang mit externen Projekten:
+    separates CMAKE-root, aber automatisches bauen 'Superbuild' `stoll` 
   * Es existiert ein [Milestone](https://github.com/CognitionGuidedSurgery/msml/milestones/Version%201.0) dafür entsprechende Issues sollten gekennzeichnet werden.
 
 * Robustes Konzept für agile Entwicklung `stoll`
   * Feature-Freezes schwierig/unmöglich 
-  * Tests zum sichern bestehender Funktionalität
-  * Kozept zum stabilisieren der Kernfunktionalität
-  * Branch oder Label Konzept für Releases
+  * Tests zum sichern bestehender Funktionalität -> Testfälle definieren!
+  * Kozept zum stabilisieren der Kernfunktionalität -> Examples ausbauen und als Testfälle nutzen
+  * Branch oder Label Konzept für Releases 
   * `weigl`:  MSML muss referenzierbar sein aus Paper ("Beispiel wurde mit Version x.y erzeugt")
     * *Meinung:* Der Kern muss versioniert werden. Operatoren, Exporter getrennt versionieren?
 
 * Parallelität
   * Anforderungen (Ebene, Datenstrukturen)
-  * Aktueller Stand & Probdleme
+  * Aktueller Stand & Probleme: Logging
+  * Schwerpunkt nach 1.0
 
 * Dokumentation 
   * Aktuell alles bisschen gefrickel
@@ -44,7 +46,7 @@
     * C++ -> Sphinx
   * Dokumentation der Kernfunktionalitäten
 
-* Tutorial als Technical Report aufsetzen?
+* Tutorial Anwender / Developer, als Technical Report aufsetzen?
 * Github Wiki aufräumen
 
 
@@ -66,8 +68,8 @@
 ## Future and Beyond
 
 * Erweiterbarkeit `stoll` 
-  * Private Funktionalität/Datenypen, local environment
-  * CLI
+  * Private Funktionalität/Datentypen, simulation environment
+  * CLI ->nexport der XML-Datei zu dem CLI
 
 * Neue Features oder Ideen
   * Exporter (Simulation) als regulären Operator

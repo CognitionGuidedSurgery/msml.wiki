@@ -1,5 +1,9 @@
 # Introduction (`areku`, `ssuwelack`)
 2-5 pages, explains overall concept, introduces most important vocabulary, shows most important python classes (e.g. uml)
+
+Draft can already be found on github: https://github.com/CognitionGuidedSurgery/msml-tutorial
+
+
 # Tutorials
 ## MSML classic CLI interface
 * Bunny with different materials (ear) with no meshing under gravity with simulation in SOFA, Abaqus, FEBio, Hiflow (`ssuwelack`)

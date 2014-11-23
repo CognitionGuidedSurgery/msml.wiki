@@ -5,19 +5,18 @@ You should start with cloning the repository in your directory of choice
 
 
 ## Building the MSML Operators
-Build for 64bit with Visual Studio 2010
+Build for 64bit with Visual Studio 2010 (2013 is not supported)
 * Download and install CMake (tested version 2.8.11.2)
 * Download and install Boost (tested version: http://sourceforge.net/projects/boost/files/boost-binaries/1.55.0-build2/ - compatible with Python 2.7.5)
  * Make sure you have a enviroment variable BOOST_ROOT pointing to your boost directory.
  * In BOOST_ROOT: Rename the the folder which contains the compile libraries to lib.
 * Download and build VTK with CMake (version 6.1 tested) 
-* Download and build CGAL with CMake (version 4.3 tested)  https://gforge.inria.fr/frs/download.php/32993/CGAL-4.3-Setup.exe
+* Download and build CGAL with CMake (version 4.3 tested, 4.3 is not supported)  https://gforge.inria.fr/frs/download.php/32993/CGAL-4.3-Setup.exe
 * Download and build Tetgen with CMake (version 1.5 tested)  http://wias-berlin.de/software/tetgen/1.5/src/tetgen1.5.0.zip
-* Download VCG via SVN (https://svn.code.sf.net/p/vcg/code/trunk/vcglib)
 * Download and install SWIG http://www.swig.org/download.html
 * Use CMake to configure and generate the MSML visual studio .sln file
  * Select the "operator" subdirectory of the msml repository as the source folder and choose build folder.
- * Fill in all notFound paths
+ * Fill in notFound paths
 
 ## Configure the Python enviroment
 * Download and install Python (take care for boost compatibility, version 2.7.5 tested) http://www.python.org/ftp/python/2.7.5/python-2.7.5.amd64.msi

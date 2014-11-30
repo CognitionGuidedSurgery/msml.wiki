@@ -9,6 +9,7 @@ Draft can already be found on github: https://github.com/CognitionGuidedSurgery/
 * Bunny with different materials (ear) with no meshing under gravity with simulation in SOFA, Abaqus, FEBio, Hiflow (`ssuwelack`)
 * Liver under gravity with meshing pipeline (Tetgen, CGAL, Netgen) (`ssuwelack`)
 * Lung example (`stoll`)
+* Mitral valve example (`schoch`)
 
 ## Python API
 ### Optimization API: 

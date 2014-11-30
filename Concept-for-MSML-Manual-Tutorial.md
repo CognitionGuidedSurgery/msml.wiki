@@ -12,6 +12,8 @@ Draft can already be found on github: https://github.com/CognitionGuidedSurgery/
 * Mitral valve example (`schoch`)
 
 ## Python API
+
+Do we really need three chapters covering optimization and Python API? `weigl`
 ### Optimization API: 
 * Lung pressure example (`stoll` and `ssuwelack`)
 * Liver under gravity (`ssuwelack`)

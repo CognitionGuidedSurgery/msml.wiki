@@ -180,6 +180,8 @@
 * [ ] Dokumentation
 
 ### STOLL
+* [ ] Solve 1.0 issues
+* [ ] Discuss issue Generic operators #114 
 
 ### Suwelack
 

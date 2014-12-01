@@ -1,5 +1,8 @@
 ### ALLE
 
+* Tutorial
+* Beschluss: Naming Convention
+* Beschluss: Test Cases
 * [ ] Ensure Naming Conventions
     * [ ] Operators
         * [ ] vdx2ctx 
@@ -43,7 +46,6 @@
         * [ ] mass 
         * [ ] linearElasticMaterial 
         * [ ] illumination 
-
 * [ ] Test cases 
     * [ ] vdx2ctx 
     * [ ] mesherTetgen in `msml.ext.tetgen:CreateVolumeMeshPython`
@@ -74,7 +76,6 @@
     * [ ] SurfaceMeshNumberOfElements in `msml.ext.misc:SurfaceMeshNumberOfElements`
     * [ ] SurfaceMeshSurfaceArea in `msml.ext.misc:SurfaceMeshSurfaceArea`
     * [ ] SurfaceMeshVolume in `msml.ext.misc:SurfaceMeshVolume`
-
 * [ ] Documentation
     * [ ] Operators
         * [ ] vdx2ctx 

@@ -159,23 +159,23 @@
 ### SCHOCH
 
 * [ ] MSMLalize EMCL's Pre/Postprocessing Scripts
-        * [ ] existing: 2D-Surface-in-3D-Space to MetaImage to Contour to 3D-VolumeMesh to *.inp
-        * [ ] existing: VonMisesStress-Visualization Paraview/python/vtk-Script
-        * [ ] open wish: Box2FacetIndices-Operator
+    * [ ] existing: 2D-Surface-in-3D-Space to MetaImage to Contour to 3D-VolumeMesh to *.inp
+    * [ ] existing: VonMisesStress-Visualization Paraview/python/vtk-Script
+    * [ ] open wish: Box2FacetIndices-Operator
               -> something similar to computeIndicesFromBoxROI @ MSML needed?!
-        * [ ] open wish: vtkIndex2PointCoords-Operator
+    * [ ] open wish: vtkIndex2PointCoords-Operator
               -> ExtractPointPositionsPython or positionFromIndices available @ MSML - how does it work?!
-        * [ ] open wish: 
+    * [ ] open wish: 
 * [ ] HiFlow3-Elasticity-MSML-Version for RESTflow
 * [ ] RESTflow and HiFlow3-Linter
 * [ ] Integration of Mitral-Valve-Reconstruction-Workflow into MSML
 * [ ] HiFlow3-MSML-Exporter
-        * [ ] should have an example/test -> see issue #137
-        * [ ] new setup of hf3.xml-Files,
-        * [ ] integrate contact simulation functionalities in Exporter (and MSML-Scene-Modelling?!).
-        * [ ] see ticket #66?! Note: HiFlow3 needs VTU in ASCII-xml-vtk-format.
-        * [ ] see ticket #83?! https://github.com/CognitionGuidedSurgery/msml/blob/master/src/msml/sorts.py#L342
-        * [ ] see ticket #88?! IOHelpers VTK writer defaults: the explicit conversion via ConvertVTKToVTU operator does always write ASCII.
+    * [ ] should have an example/test -> see issue #137
+    * [ ] new setup of hf3.xml-Files,
+    * [ ] integrate contact simulation functionalities in Exporter (and MSML-Scene-Modelling?!).
+    * [ ] see ticket #66?! Note: HiFlow3 needs VTU in ASCII-xml-vtk-format.
+    * [ ] see ticket #83?! https://github.com/CognitionGuidedSurgery/msml/blob/master/src/msml/sorts.py#L342
+    * [ ] see ticket #88?! IOHelpers VTK writer defaults: the explicit conversion via ConvertVTKToVTU operator does always write ASCII.
 * [ ] MSML-activated run of Hiflow3-Elasticity-Application
 * [ ] Dokumentation
 

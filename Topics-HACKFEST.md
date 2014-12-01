@@ -3,7 +3,43 @@
 * Tutorial
 * Beschluss: Naming Convention
 * Beschluss: Test Cases
+* [ ] Beispiel aufräumen (Dateirechte, ...)
 * [ ] Ensure Naming Conventions
+    * [ ] Exporter
+        * [ ] Sofa
+        * [ ] Hiflow
+        * [ ] Abaqus
+        * [ ] FeBIO
+    * [ ] Examples
+        * [ ] BunnyExample
+            * [ ] bunny.msml.xml
+            * [ ] bunnyCGAL.msml.xml
+            * [ ] bunnyCGALHigh.msml.xml
+            * [ ] bunnyCGAL_HiFlow3.msml.xml
+            * [ ] bunnyExampleCuda.xml
+            * [ ] bunnySpringsToFixed.xml
+            * [ ] bunnyTetgen_HiFlow3.msml.xml
+            * [ ] bunnyVoxelMeshing.msml.xml
+            * [ ] bunnyVoxelMeshingNoHoles.msml.xml
+        * [ ] CGALi2vExample
+            * [ ] CGALExample.xml
+            * [ ] CGALExamplePressure.xml
+            * [ ] CGALExamplePressure_surfaces_movie.xml
+            * [ ] Lungs_new.xml
+            * [ ] Lungs_new_example_issue_108.xml
+            * [ ] Lungs_new_wild.xml
+            * [ ] Lungs_vars_only.xml
+        * [ ] LiverExample
+            * [ ] liverLinear.msml.xml
+            * [ ] liverLinear_py.msml.xml
+        * [ ] MeshExample
+            * [ ] bunnyMeshing.msml.xml
+        * [ ] PythonExamples/Beam
+            * [ ] beamLinearDisp.msml.xml
+            * [ ] beamLinearSurfacePressure.msml.xml
+        * [ ] PythonExamples
+            * [ ] color-example-sub.xml
+            * [ ] color-example.xml
     * [ ] Operators
         * [ ] vdx2ctx 
         * [ ] mesherTetgen in `msml.ext.tetgen:CreateVolumeMeshPython`

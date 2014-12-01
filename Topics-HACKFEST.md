@@ -119,8 +119,19 @@
         * [ ] mass 
         * [ ] linearElasticMaterial 
         * [ ] illumination 
+### SCHOCH
+
+### STOLL
+
+### Suwelack
 
 ### WEIGL
 
 * [ ] Übergabe `hf3lint`
 * [ ] Übergabe `elasticity` (binary)
+* [ ] Planung: Web Services 
+* [ ] Demonstrator für CLI -> WebService
+* [ ] CircleCI abschließen 
+    * [ ] add tetgen1.5
+    * ... 
+* [ ] Wenn 14.04 fertig -> Docker testweise aufsetzen

@@ -120,3 +120,6 @@
         * [ ] illumination 
 
 ### WEIGL
+
+* [ ] Übergabe `hf3lint`
+* [ ] Übergabe `elasticity` (binary)

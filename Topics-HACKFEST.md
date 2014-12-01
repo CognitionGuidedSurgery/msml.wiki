@@ -164,6 +164,7 @@
 
 ### WEIGL
 
+* [ ] Neues Binary `elasticity`
 * [ ] Übergabe `hf3lint`
 * [ ] Übergabe `elasticity` (binary)
 * [ ] Planung: Web Services 

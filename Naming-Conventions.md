@@ -20,3 +20,5 @@
 
    Karlsruhe suggests to add a new attribute `target` for `<arg>`
    under `<parameters>` for noting "output parameters".
+
+* Add operator framework (e.g. CGAL) when a celar assiciation is possible

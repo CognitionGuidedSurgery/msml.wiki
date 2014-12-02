@@ -1,7 +1,7 @@
 * Element and Operator names in CamelCase with first letter in upper
 case. Consecutives letters in abbreviations in lower case.
 
-        `Examples: MesherTetgen, ApplyDvf`
+        *Examples:* `MesherTetgen`, `ApplyDvf`
 
 * Argument names (Input, Output, Parameters) in CamelCase with first
 letter in lower case.

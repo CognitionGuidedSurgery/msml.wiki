@@ -19,3 +19,7 @@ Do we really need three chapters covering optimization and Python API? `weigl`
 * Liver under gravity (`ssuwelack`)
 * Liver more complex boundary adaptation with splines (`ssuwelack`)
 
+## MSML Developer
+
+* How to add a new operator
+* How to add a new sort

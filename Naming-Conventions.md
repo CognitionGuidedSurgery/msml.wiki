@@ -1,5 +1,5 @@
 * Element and Operator names in CamelCase with first letter in upper
-case. Conservatives letters in abbreviations in lower case.
+case. Consecutives letters in abbreviations in lower case.
 
         `Examples: MesherTetgen, ApplyDvf`
 

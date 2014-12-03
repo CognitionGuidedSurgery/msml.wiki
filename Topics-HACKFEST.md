@@ -190,9 +190,7 @@
 * [x] Neues Binary `elasticity`
 * [x] Übergabe `hf3lint`
 * [x] Übergabe `elasticity` (binary)
-* [ ] Planung: Web Services 
-* [ ] Demonstrator für CLI -> WebService
-* [ ] CircleCI abschließen 
+* [x] CircleCI abschließen 
     * [x] add tetgen1.5
-    * [ ] add sofa
-* [ ] Wenn 14.04 fertig -> Docker testweise aufsetzen
+    * [x] add sofa
+* [x] Wenn 14.04 fertig -> Docker testweise aufsetzen

@@ -13,9 +13,11 @@
   `<meta><entry key="doc"> ... </entry></meta>` for Operators.
   * Operators should have a meta entry "category" for defining kind operators.
 
-  *Examples:* `Mesher`, `Slicer`, `Vizualization`, ...
+  *Examples:* `Mesher`, `Slicer`, `Vizualization`, …
 
 4. Parameters with the output filename should be marked accordingly.
    (`target` attribute) and the name should start with `t`.
 
-5. Add a hint to the operator framework in the operator name is possible (e.g. CGAL) for a clear association.
+5. Add a hint to the operator framework in the operator name is possible for a clear association.
+  
+   *Examples:* `TetgenMesher`, `CgalMesher`, …

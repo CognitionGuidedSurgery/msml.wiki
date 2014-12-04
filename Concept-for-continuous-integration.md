@@ -1,3 +1,5 @@
+Server: https://circleci.com/
+
 # Overall concept developed by `areku`
 Current status: Hosted CircleCI or self hosted drone.io
 Test cases: Use Boost Unit Test framework

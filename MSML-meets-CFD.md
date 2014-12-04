@@ -4,7 +4,7 @@ New boundary conditions: Pressure, velocity (time depended for instationary prob
 
 Output: pVTU - already integrated into HiFlow exporter, HDF5 format
 
-Generic
+Generic framework for PDE numerics -> XML input format can be written with HiFlow exporter
 
 # Integration of VMTK
 

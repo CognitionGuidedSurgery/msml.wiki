@@ -16,6 +16,7 @@ Build for 64bit with Visual Studio 2010 (2013 is not supported)
 * Download and install SWIG http://www.swig.org/download.html
 * Use CMake to configure and generate the MSML visual studio .sln file
  * Select the "operator" subdirectory of the msml repository as the source folder and choose build folder.
+ * Install a SVN client with svn command line tool ( e.g. Tortoise SVN with custom installation and enabled command line client tools)
  * Fill in notFound paths
 
 ## Configure the Python enviroment

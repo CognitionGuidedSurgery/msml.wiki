@@ -30,5 +30,3 @@ Build for 64bit with Visual Studio 2010 (2013 is not supported)
 ##FAQ
 Python Error "Error is DLL load failed: The module was not found.": means the dll was found but a dependency could not be loaded. Try to use the dependecy walker. Have you included all shared dll dirs in path? 
 
-## Optimization:
-scipy‑0.14.0.win‑amd64‑py2.7.exe (and req.) from http://www.lfd.uci.edu/~gohlke/pythonlibs/

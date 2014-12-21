@@ -5,7 +5,10 @@
   * [ ] rotation 
   * [ ] subprocess 
 * [ ] cli to msml
+  * A user package exists, examples needed. 
+  * Patch for MSML (binary search path) exists  
 * [ ] msml to cli
+  * 
 
 # Missing semantics
 

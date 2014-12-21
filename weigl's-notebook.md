@@ -1,3 +1,11 @@
+# TODOs
+
+* [ ] sfb125 webservice concept
+* [ ] Hiflow-Exporter, rework
+  * [ ] rotation 
+  * [ ] subprocess 
+* 
+
 # Missing semantics
 
 * What is about multiple constraints with the same forStep value? (support/or not)

@@ -4,7 +4,8 @@
 * [ ] Hiflow-Exporter, rework
   * [ ] rotation 
   * [ ] subprocess 
-* 
+* [ ] cli to msml
+* [ ] msml to cli
 
 # Missing semantics
 

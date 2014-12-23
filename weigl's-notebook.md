@@ -1,14 +1,26 @@
 # TODOs
 
 * [ ] sfb125 webservice concept
+* [ ] User Repositories/Package concept 
 * [ ] Hiflow-Exporter, rework
   * [ ] rotation 
+    * [x] calculation of the rotation matrix
+    * [x] writing rotation operator 
+    * [ ] test rotation operation 
+    * [ ] complete in exporter
   * [ ] subprocess 
+    * catch output from elasticity into logfile
 * [ ] cli to msml
   * A user package exists, examples needed. 
   * Patch for MSML (binary search path) exists  
 * [ ] msml to cli
-  * 
+  * **Decisions**: 
+    * every operator will be exported
+    * [ ] a tool exports complete MSML Workflows 
+      * [ ] generating of CLI XML for Workflows
+      * `->` Output file detection
+      * [ ] generating of a wrapper script (argparse + xml generation)
+
 
 # Missing semantics
 

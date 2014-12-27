@@ -20,7 +20,8 @@
       * [ ] generating of CLI XML for Workflows
       * `->` Output file detection
       * [ ] generating of a wrapper script (argparse + xml generation)
-
+* [ ] msml-wizard
+  * [ ] waiting concept from nico
 
 # Missing semantics
 

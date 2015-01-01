@@ -2,6 +2,7 @@
 
 * [ ] sfb125 webservice concept
 * [ ] User Repositories/Package concept 
+  * [ ] Better command line support
 * [ ] Hiflow-Exporter, rework
   * [ ] rotation 
     * [x] calculation of the rotation matrix
@@ -13,6 +14,7 @@
 * [ ] cli to msml
   * A user package exists, examples needed. 
   * Patch for MSML (binary search path) exists  
+  * [ ] new operator class for cli
 * [ ] msml to cli
   * **Decisions**: 
     * every operator will be exported

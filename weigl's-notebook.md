@@ -3,6 +3,10 @@
 * [ ] sfb125 webservice concept
 * [ ] User Repositories/Package concept 
   * [ ] Better command line support
+  * [x] prototype central registry
+  * [x] cmd tool for management of cli
+  * [ ] chaining repositories
+  * [ ] requires, provide for packages?
 * [ ] Hiflow-Exporter, rework
   * [ ] rotation 
     * [x] calculation of the rotation matrix

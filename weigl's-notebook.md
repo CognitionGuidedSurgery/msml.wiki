@@ -28,7 +28,7 @@
       * [ ] generating of a wrapper script (argparse + xml generation)
 * [ ] msml-wizard
   * [ ] waiting concept from nico
-
+* [ ] circle ci fix python-vtk #204
 # Missing semantics
 
 * What is about multiple constraints with the same forStep value? (support/or not)

@@ -1,6 +1,9 @@
 # TODOs
 
 * [ ] sfb125 webservice concept
+* [ ] MSML as a Webservice
+  * [ ] Server Setup
+  * [ ] Webservice concept (input/output/user)
 * [ ] User Repositories/Package concept 
   * [ ] Better command line support
   * [x] prototype central registry

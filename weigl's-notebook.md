@@ -5,10 +5,12 @@
   * [ ] Server Setup
   * [ ] Webservice concept (input/output/user)
 * [ ] User Repositories/Package concept 
-  * [ ] Better command line support
+  * [x] Better command line support
   * [x] prototype central registry
+    * [ ] rework for xml
   * [x] cmd tool for management of cli
-  * [ ] chaining repositories
+    * [ ] rework for xml
+  * [x] chaining repositories (**import**)
   * [ ] requires, provide for packages?
 * [ ] Hiflow-Exporter, rework
   * [ ] rotation 
@@ -18,17 +20,17 @@
     * [ ] complete in exporter
   * [ ] subprocess 
     * catch output from elasticity into logfile
-* [ ] cli to msml
+* [x] cli to msml
   * A user package exists, examples needed. 
   * Patch for MSML (binary search path) exists  
-  * [ ] new operator class for cli
-* [ ] msml to cli
+  * [-] new operator class for cli
+* [x] msml to cli
   * **Decisions**: 
     * every operator will be exported
-    * [ ] a tool exports complete MSML Workflows 
-      * [ ] generating of CLI XML for Workflows
-      * `->` Output file detection
-      * [ ] generating of a wrapper script (argparse + xml generation)
+    * [x] a tool exports complete MSML Workflows 
+      * [x] generating of CLI XML for Workflows
+      * `->` Output file detection 
+      * [x] generating of a wrapper script (argparse + xml generation)
 * [ ] msml-wizard
   * [ ] waiting concept from nico
 * [ ] circle ci fix python-vtk #204

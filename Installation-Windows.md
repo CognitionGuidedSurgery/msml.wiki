@@ -10,8 +10,9 @@ Build for 64bit with Visual Studio 2010 (2013 is not supported)
 * Download and install Boost (tested version: http://sourceforge.net/projects/boost/files/boost-binaries/1.55.0-build2/ - comp.\aatible with Python 2.7.5)
  * Make sure you have a enviroment variable BOOST_ROOT pointing to your boost directory.
  * In BOOST_ROOT: Rename the the folder which contains the compile libraries to lib.
-* Download and build VTK with CMake (version 6.1 tested) 
+* Download and build VTK(with Python Module) with CMake(version 6.1 tested) 
 * Download and build CGAL with CMake (version 4.3 tested, 4.5 is not supported)  https://gforge.inria.fr/frs/download.php/32993/CGAL-4.3-Setup.exe
+ * CGAL 4.3 doesn't ship their third party libraries. Take a look at: http://doc.cgal.org/latest/Manual/installation.html#secessential3rdpartysoftware
 * Download and build Tetgen with CMake (version 1.5 tested)  http://wias-berlin.de/software/tetgen/1.5/src/tetgen1.5.0.zip
 * Download and install SWIG http://www.swig.org/download.html
 * Install a SVN client with svn.exe command line tool ( e.g. Tortoise SVN with custom installation and enabled command line client tools)

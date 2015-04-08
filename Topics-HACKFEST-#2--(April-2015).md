@@ -38,15 +38,18 @@
 * Dockerimage available, how to distribute?
 * MedKinfu?
 
+# Verschiedenes
+* Lizenzwechsel zu LGPL/AGPL, Grenze ?
+* Autoren angeben
 
 # Web
 
 * Current components
-** Storage service (subset of webdav)
-** Authentication: Draft ready, partially coded, compare to JWT, domain concept
-** Nginx based installation
-** Docker based webservice, gunicorn based
-** Web forms (CLI2Web, MSML2Web)
+   * Storage service (subset of webdav)
+   * Authentication: Draft ready, partially coded, compare to JWT, domain concept
+   * Nginx based installation
+   * Docker based webservice, gunicorn based
+   * Web forms (CLI2Web, MSML2Web)
 
 
 # Future

@@ -4,30 +4,50 @@
   * Implementation: execute mitral valve example via /api/clisupport.py (#217) in a framework (e.g. MITK)
   * Discuss: Meta data for Workflows (Changes for CLI support) #226
   * Discuss: Provide CLI compatible script for each operator #180 (discuss if we need it) => Provide a good practice document: How to Wrap my MSML functionality for CLI
+  * Bunny example hat funktioniert, Dokumentation noch einchecken
 * CLIs in MSML einbinden
   * Implementation: example for MUP #216 (Add MSML example with 3D reconstruction plugged in as CLI via MUP) -Or demo of mup-niftyreg 
   * => Provide a good practice document: How integrate CLI modules into the MSML
-
-* Erstes Beispiel mit CLI in MITK hat funktioniert (Bunny)
-   * Fuckup war bei mir die Mischung aus compilierten 12.04 und 14.04 Distro mit Python-Abhängigkeiten
-   * Ich habe den wirklichen Vorteil noch nicht verstanden. 
-   * Für eine bessere Generierung fehlen Metadaten für Variablen
+* Wrapping of operators in CLI
 
 # Fixes/Release
 
+* Dokumentation zu Beispiel MUP
 * Windows Version wiederherstellen #229 (Fehlerquellen identifizieren (#213, #195)
   * CPack aus windows config werfen, Pfade aufräumen, schauen was bei SWIG nicht geht) -Release (#219)
 
 # XNAT
   * Provide a good practice document: How load/store data with SFB XNAT
+  * Example use case
+  * Environment variables
+  * Authentication
+
+# Abaqus exporter / new mapper
+  * FEBio exporter?
+  * SOFA exporter enhancement / rewrite?
+  * Extension handling?
+  * Contact model in MSML?
+  * Tutorial: How to write a new Mapper/exporter?
+
+# Tutorials /Documentation
+  *  Are done in context of the MedSim lecture
+  *  Which tutorials?
+
+# MSML as an image / container
+* VirtualBox image?
+* Dockerimage available, how to distribute?
+* MedKinfu?
+
 
 # Web
 
-* Bei Webservices gibt es soweit stillstand. 
-  * Docker Container funktionieren, allgemeiner Standard/Repository fehlt
-  * Medkinfu ist ein bisschen komplizierter zu Dockerizieren, (NVIDIA Grafikkarten-Treiber) 
-    * Abhängigkeiten achen dort 2 GB aus.
- 
+* Current components
+** Storage service (subset of webdav)
+** Authentication: Draft ready, partially coded, compare to JWT, domain concept
+** Nginx based installation
+** Docker based webservice, gunicorn based
+** Web forms (CLI2Web, MSML2Web)
+
 
 # Future
 

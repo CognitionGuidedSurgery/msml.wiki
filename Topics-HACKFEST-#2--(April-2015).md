@@ -3,7 +3,8 @@
 * MSML in CLI wrappen:
   * Implementation: execute mitral valve example via /api/clisupport.py (#217) in a framework (e.g. MITK)
   * Discuss: Meta data for Workflows (Changes for CLI support) #226
-  * Discuss: Provide CLI compatible script for each operator #180 (discuss if we need it) => Provide a good practice document: How to Wrap my MSML functionality for CLI
+  * Discuss: Provide CLI compatible script for each operator #180 (discuss if we need it) 
+  * => Provide a good practice document: How to Wrap my MSML functionality for CLI
   * Bunny example hat funktioniert, Dokumentation noch einchecken
 * CLIs in MSML einbinden
   * Implementation: example for MUP #216 (Add MSML example with 3D reconstruction plugged in as CLI via MUP) -Or demo of mup-niftyreg 
@@ -18,12 +19,13 @@
 
 # XNAT
   * Provide a good practice document: How load/store data with SFB XNAT
-  * Example use case
+  * Example use case (including MSML workflow with access to XNAT: load and store data)
   * Environment variables
   * Authentication
 
 # Abaqus exporter / new mapper
   * FEBio exporter?
+  * HiFlow3 exporter?
   * SOFA exporter enhancement / rewrite?
   * Extension handling?
   * Contact model in MSML?

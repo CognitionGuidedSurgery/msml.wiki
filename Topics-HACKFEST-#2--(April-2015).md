@@ -64,7 +64,7 @@
    * Automatisches "Lifting" von Operatoren für einzelne Dateien auf Listen/Mengen
    * siehe letzten Github Issue (https://github.com/CognitionGuidedSurgery/msml/issues/227)
   
-* [ ] Mehrfache Exporter für ein Workflow
+* [ ] Exporter als Operator / Mehrfache Exporter für ein Workflow
   * Vermutlich Erweiterung um Makro-Operatoren 
     * Makro-Operatoren bauen ihre Ein/Ausgabe-Slotw aufgrund der Informationen im Workflow. 
 

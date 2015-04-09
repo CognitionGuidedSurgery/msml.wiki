@@ -21,8 +21,10 @@
 # XNAT
   * Provide a good practice document: How load/store data with SFB XNAT
   * Example use case (including MSML workflow with access to XNAT: load and store data)
+  * read/use/write associated RDF data
   * Environment variables
   * Authentication
+
 
 # Abaqus exporter / new mapper
   * FEBio exporter?
@@ -44,6 +46,8 @@
 # Verschiedenes
 * Lizenzwechsel zu LGPL/AGPL, Grenze ?
 * Autoren angeben
+* MSML in SFB Demonstratoren
+   * Workstation im SFB-NewTechIncubator, auf der dann eine MSML, sowie HiFlow3, SOFA, MITK, etc. installiert sind, und ein Xnat-Zugang eingerichtet ist, sodass wir dann Workflows/Pipelines in der MSML ablaufen lassen und deren Ergebnisse vorzeigen können? 
 
 # Web
 

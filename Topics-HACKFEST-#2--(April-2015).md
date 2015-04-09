@@ -16,7 +16,7 @@
 * Dokumentation zu Beispiel MUP
 * Windows Version wiederherstellen #229 (Fehlerquellen identifizieren (#213, #195)
   * CPack aus windows config werfen, Pfade aufräumen, schauen was bei SWIG nicht geht) 
-  * Release (#219)
+* Release (#219)
 
 # XNAT
   * Provide a good practice document: How load/store data with SFB XNAT

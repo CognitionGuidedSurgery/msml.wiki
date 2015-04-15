@@ -28,8 +28,8 @@
 
 # Abaqus exporter / new mapper
   * FEBio exporter?
-  * HiFlow3 exporter?
-  * SOFA exporter enhancement / rewrite?
+  * HiFlow3 exporter, Mitral valve version?
+  * SOFA exporter enhancement / rewrite, contact model compatibility?
   * Extension handling?
   * Contact model in MSML?
   * Tutorial: How to write a new Mapper/exporter?
@@ -38,6 +38,10 @@
   *  Examples (XNAT, optimization, ...)
   *  Are done in context of the MedSim lecture
   *  Which tutorials?
+
+# Paperplanung
+  * Anwendungsorientiert (Markus)
+  * Semantikorientiert, genereller Kontext (Stefan)
 
 # MSML as an image / container
 * VirtualBox image?

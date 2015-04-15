@@ -35,6 +35,7 @@
   * Tutorial: How to write a new Mapper/exporter?
 
 # Tutorials /Documentation
+  *  Examples (XNAT, optimization, ...)
   *  Are done in context of the MedSim lecture
   *  Which tutorials?
 

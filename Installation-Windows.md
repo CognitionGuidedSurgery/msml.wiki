@@ -18,8 +18,9 @@ Build for 64bit with Visual Studio 2010 (2013 is not supported)
 * Install a SVN client with svn.exe command line tool ( e.g. Tortoise SVN with custom installation and enabled command line client tools)
 * Use CMake to configure and generate the MSML visual studio .sln file
  * Select the "operator" subdirectory of the msml repository as the source folder and choose build folder.
-
  * Fill in notFound paths
+* If compressed data is to be used (*.ctx.gz for example) in a workflow, gunzip will be needed on PATH
+
 
 ## Configure the Python enviroment
 * Download and install Python (take care for boost compatibility, version 2.7.5 tested) http://www.python.org/ftp/python/2.7.5/python-2.7.5.amd64.msi or from http://p-nand-q.com/python/building-python-27-with-vs2010.html (includes a debug lib)

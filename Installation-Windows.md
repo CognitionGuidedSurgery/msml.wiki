@@ -26,7 +26,8 @@ Build for 64bit with Visual Studio 2010 (2013 is not supported)
 * Download and install Python (take care for boost compatibility, version 2.7.5 tested) http://www.python.org/ftp/python/2.7.5/python-2.7.5.amd64.msi or from http://p-nand-q.com/python/building-python-27-with-vs2010.html (includes a debug lib)
 * Download and install Eclipse (Kepler Service Release 1 tested) http://artfiles.org/eclipse.org//technology/epp/downloads/release/kepler/SR1/eclipse-standard-kepler-SR1-win32-x86_64.zip
 * Download and copy Pydev to eclipse folder (http://sourceforge.net/projects/pydev/files/pydev/PyDev%203.3.3/ tested)
-* Use PIP (https://pip.pypa.io/en/latest/installing.html) to install required python packages (pip.exe install -r requirements.txt)
+* Install http://pyyaml.org/wiki/PyYAML
+* Use PIP (https://pip.pypa.io/en/latest/installing.html) to install other required python packages (pip.exe install -r requirements.txt)
 * Get SciPy for Optimization tasks with MSML http://www.lfd.uci.edu/~gohlke/pythonlibs/#scipy-stack
 
 ##FAQ

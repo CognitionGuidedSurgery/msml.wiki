@@ -28,7 +28,7 @@ Build for 64bit with Visual Studio 2010 (2013 is not supported)
 * Download and copy Pydev to eclipse folder (http://sourceforge.net/projects/pydev/files/pydev/PyDev%203.3.3/ tested)
 * Install http://pyyaml.org/wiki/PyYAML
 * Use PIP (https://pip.pypa.io/en/latest/installing.html) to install other required python packages (pip.exe install -r requirements.txt)
-* Get SciPy for Optimization tasks with MSML http://sourceforge.net/projects/scipy/?source=directory
+* Get SciPy for Optimization tasks with MSML http://sourceforge.net/projects/scipy/?source=directory (make sure you use the amd64 version)
 
 ##FAQ
 Python Error "Error is DLL load failed: The module was not found.": means the dll was found but a dependency could not be loaded. Try to use the dependecy walker. Have you included all shared dll dirs in path? 
